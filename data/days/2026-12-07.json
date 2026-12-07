@@ -1,0 +1,3550 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T16:16+08:00",
+ "categories": [
+  {
+   "id": "explosives",
+   "name": "民爆"
+  },
+  {
+   "id": "mining",
+   "name": "矿业"
+  },
+  {
+   "id": "ai",
+   "name": "AI 进展"
+  },
+  {
+   "id": "tech",
+   "name": "技术博客"
+  }
+ ],
+ "items": [
+  {
+   "id": "442d8c2860d32ca8",
+   "title": "【欧洲】一家破产与一座开工：绿氢产业的\"筛选期\"到了！",
+   "link": "https://www.sohu.com/a/1111226224_121124542",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "搜狐",
+   "category": "explosives",
+   "published": "2026-12-06T23:13:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "f16dffebbf53ca1f",
+   "title": "The 10 most shorted ASX stocks plus the biggest risers and fallers – Week 50",
+   "link": "https://www.msn.com/en-au/money/top-stocks/the-10-most-shorted-asx-stocks-plus-the-biggest-risers-and-fallers-week-50/ar-AA2iZWSs",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "Market Index on MSN",
+   "category": "explosives",
+   "published": "2026-12-06T18:56:57+00:00",
+   "hits": [],
+   "title_zh": "10 只最受做空的 ASX 股票以及涨幅最大和跌幅最大的股票 – 第 50 周"
+  },
+  {
+   "id": "a6dd32ccca48d9e4",
+   "title": "Oscar season is finally here. Who were the big winners this week?",
+   "link": "https://www.msn.com/en-au/entertainment/celebrities/oscar-season-is-finally-here-who-were-the-big-winners-this-week/ar-AA2iZrrA",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "USA TODAY on MSN",
+   "category": "explosives",
+   "published": "2026-12-06T16:00:14+00:00",
+   "hits": [],
+   "title_zh": "奥斯卡季终于来了。谁是本周的大赢家？"
+  },
+  {
+   "id": "91510337c775863a",
+   "title": "University of Melbourne develops AI framework to improve landslide early warning systems",
+   "link": "https://propnewstime.com/latestnewsstories/NDE5NzM=/university-of-melbourne-develops-ai-framework-to-improve-landslide-early-warning-systems",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "Prop News Time",
+   "category": "explosives",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": [],
+   "title_zh": "墨尔本大学开发人工智能框架改善山体滑坡预警系统"
+  },
+  {
+   "id": "e92dabf235fde69e",
+   "title": "Wemby and Advanced Statistics Agree: Spurs Have NBA's Best Lineup",
+   "link": "https://ca.sports.yahoo.com/news/wemby-advanced-statistics-agree-spurs-221436526.html",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "Yahoo Sports Canada",
+   "category": "explosives",
+   "published": "2026-12-06T14:14:00+00:00",
+   "hits": [],
+   "title_zh": "温比和高级统计数据一致认为：马刺拥有 NBA 最佳阵容"
+  },
+  {
+   "id": "edc770c99b8cca4f",
+   "title": "Santa Cruz in Argentina pushes green hydrogen planning, but projects remain at development ...",
+   "link": "https://www.hydrogenfuelnews.com/santa-cruz-pushes-green-hydrogen-planning-but-projects-remain-at-development-sta/8577242/",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "Hydrogen Fuel News",
+   "category": "explosives",
+   "published": "2026-12-06T14:03:00+00:00",
+   "hits": [],
+   "title_zh": "阿根廷圣克鲁斯推动绿色氢规划，但项目仍在开发中......"
+  },
+  {
+   "id": "581145bd925f1446",
+   "title": "Why Is Pacific Lime and Cement (ASX:PLA) Building at Kido?",
+   "link": "https://kalkinemedia.com/au/stocks/industrial/why-is-pacific-lime-and-cement-asxpla-building-at-kido",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "Kalkine Media",
+   "category": "explosives",
+   "published": "2026-12-06T12:49:00+00:00",
+   "hits": [],
+   "title_zh": "Pacific Lime and Cement (ASX:PLA) 为何在 Kido 建设？"
+  },
+  {
+   "id": "d18ccfc8c627f846",
+   "title": "Vatican panel faults Catholic Church for 'gaslighting' abuse victims",
+   "link": "https://theeagle.com/life-entertainment/nation-world/faith-values/article_d9e0685f-368b-5963-a35e-32a92f54cb65.html",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "The Eagle",
+   "category": "explosives",
+   "published": "2026-12-06T12:30:00+00:00",
+   "hits": [],
+   "title_zh": "梵蒂冈小组指责天主教会“煤气灯”虐待受害者"
+  },
+  {
+   "id": "eeffddf7c3cde9ed",
+   "title": "Power Minerals Reports 43m at 2,047 ppm Y2O3 in Morro do Ferro Drilling Campaign",
+   "link": "https://kalkinemedia.com/au/news/announcements/power-minerals-reports-43m-at-2047-ppm-y2o3-in-morro-do-ferro-drilling-campaign",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "Kalkine Media",
+   "category": "explosives",
+   "published": "2026-12-06T12:15:00+00:00",
+   "hits": [],
+   "title_zh": "Power Minerals 报告 Morro do Ferro 钻探活动中 Y2O3 浓度为 43m，浓度为 2,047 ppm"
+  },
+  {
+   "id": "ff130e17c9dd9f5e",
+   "title": "苹果产品更新计划曝光，2027年初预计推出8款新品：iPhone 18将搭载A20 ...",
+   "link": "https://www.sohu.com/a/1111125104_121117463",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "搜狐",
+   "category": "explosives",
+   "published": "2026-12-06T11:35:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "7ccf27f4781f7c26",
+   "title": "Toyflation? Holiday shoppers face price hikes for playthings",
+   "link": "https://jg-tc.com/news/nation-world/business/economy/article_da1aaecc-4bd6-5d83-a24d-93a3c338dab1.html",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "JG-TC.com",
+   "category": "explosives",
+   "published": "2026-12-06T05:30:00+00:00",
+   "hits": [],
+   "title_zh": "玩具通货膨胀？假日购物者面临玩具价格上涨"
+  },
+  {
+   "id": "42ae6ce9ac0c2dbb",
+   "title": "日本独自用餐的艺术 为何值得一个人细细品味？",
+   "link": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/simp",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "BBC",
+   "category": "explosives",
+   "published": "2026-12-06T00:38:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "755de3de80ecd6fb",
+   "title": "A Utah family's decades-long search for answers in teen's disappearance",
+   "link": "https://www.yahoo.com/news/us/articles/utah-familys-decades-long-search-030000206.html",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "Yahoo",
+   "category": "explosives",
+   "published": "2026-12-05T16:01:00+00:00",
+   "hits": [],
+   "title_zh": "犹他州一个家庭数十年来寻找青少年失踪的答案"
+  },
+  {
+   "id": "858415e3dd0fc586",
+   "title": "Prep Baseball Wisconsin Best of 2026: Top Fastball Velocities",
+   "link": "https://www.prepbaseballreport.com/news/WI/prep-baseball-wisconsin-best-of-2026--top-fastball-velocities",
+   "summary": "",
+   "source": "国际民爆企业",
+   "origin": "Prep Baseball Report",
+   "category": "explosives",
+   "published": "2026-12-05T16:01:00+00:00",
+   "hits": [],
+   "title_zh": "威斯康星州预科棒球 2026 年最佳：顶级快球速度"
+  },
+  {
+   "id": "1af255066cd219b6",
+   "title": "Dyno Nobel (ASX:DNL): ASX 100 Explosives Group Reveals Which Regions Led Its Result",
+   "link": "https://kalkinemedia.com/au/stocks/industrial/dyno-nobel-asxdnl-asx-100-explosives-group-reveals-which-regions-led-its-result",
+   "summary": "",
+   "source": "硝酸铵市场",
+   "origin": "Kalkine Media",
+   "category": "explosives",
+   "published": "2026-12-06T13:20:00+00:00",
+   "hits": [
+    "Dyno Nobel"
+   ],
+   "title_zh": "Dyno Nobel (ASX:DNL)：ASX 100 Explosives Group 揭示哪些地区领先其结果"
+  },
+  {
+   "id": "207c244af142f4ee",
+   "title": "BT opening bell: Sensex rises 280 pts, Nifty crosses 25,750; IT shares lead gains",
+   "link": "https://www.msn.com/en-in/money/topstories/bt-opening-bell-sensex-rises-280-pts-nifty-crosses-25750-it-shares-lead-gains/ar-AA2j0Bvd",
+   "summary": "",
+   "source": "爆破技术与安全（英文）",
+   "origin": "Business Today on MSN",
+   "category": "explosives",
+   "published": "2026-12-06T20:20:40+00:00",
+   "hits": [],
+   "title_zh": "BT 开盘：Sensex 上涨 280 点，Nifty 交叉 25,750 点； IT股领涨"
+  },
+  {
+   "id": "adfb75b9a4132479",
+   "title": "AI breaks new ground in world of mining",
+   "link": "https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a?syn-25a6b1a6=1",
+   "summary": "",
+   "source": "爆破技术与安全（英文）",
+   "origin": "Financial Times",
+   "category": "explosives",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": [],
+   "title_zh": "人工智能在采矿领域开辟新天地"
+  },
+  {
+   "id": "31aac14710ad7b3c",
+   "title": "Thunder Lock In Key WBBL Trio",
+   "link": "https://www.sydneythunder.com.au/news/4619628/thunder-lock-in-key-wbbl-trio",
+   "summary": "",
+   "source": "爆破技术与安全（英文）",
+   "origin": "sydneythunder",
+   "category": "explosives",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": [],
+   "title_zh": "Thunder Lock In Key WBBL 三重奏"
+  },
+  {
+   "id": "3c04a3ecdcb4dabf",
+   "title": "Week 13 inactives for Lions",
+   "link": "https://www.msn.com/en-us/sports/football/week-13-inactives-for-lions/ar-AA2iYr96",
+   "summary": "",
+   "source": "爆破技术与安全（英文）",
+   "origin": "USA TODAY on MSN",
+   "category": "explosives",
+   "published": "2026-12-06T08:36:07+00:00",
+   "hits": [],
+   "title_zh": "狮子会第 13 周不活跃"
+  },
+  {
+   "id": "318c5ae16714a0a3",
+   "title": "Mining and being a good neighbor need not be mutually exclusive",
+   "link": "https://www.newsminer.com/opinion/editorials/mining-and-being-a-good-neighbor-need-not-be-mutually-exclusive/article_d3c79bcd-2492-40b1-806c-5e2c26376368.html",
+   "summary": "",
+   "source": "爆破技术与安全（英文）",
+   "origin": "Fairbanks Daily News-Miner",
+   "category": "explosives",
+   "published": "2026-12-06T07:00:00+00:00",
+   "hits": [],
+   "title_zh": "采矿和成为好邻居不一定是相互排斥的"
+  },
+  {
+   "id": "c7fe7c8b94ae1063",
+   "title": "Media Statement: Committee Concludes Public Hearings on Mine Health and Safety Amendment ...",
+   "link": "https://www.parliament.gov.za/press-releases/media-statement-committee-concludes-public-hearings-mine-health-and-safety-amendment-bill-north-west-calls-protection-beyond-mine-gates",
+   "summary": "",
+   "source": "爆破技术与安全（英文）",
+   "origin": "Parliament of the Republic of South Africa",
+   "category": "explosives",
+   "published": "2026-12-05T16:01:00+00:00",
+   "hits": [],
+   "title_zh": "媒体声明：委员会结束关于矿山健康与安全修正案的公开听证会......"
+  },
+  {
+   "id": "3398f8f8f0dedefe",
+   "title": "新たな癒やしとして定着したAIペット、一番人気は非言語タイプ ...",
+   "link": "https://www.msn.com/ja-jp/news/techandscience/%E6%96%B0%E3%81%9F%E3%81%AA%E7%99%92%E3%82%84%E3%81%97%E3%81%A8%E3%81%97%E3%81%A6%E5%AE%9A%E7%9D%80%E3%81%97%E3%81%9Fai%E3%83%9A%E3%83%83%E3%83%88-%E4%B8%80%E7%95%AA%E4%BA%BA%E6%B0%97%E3%81%AF%E9%9D%9E%E8%A8%80%E8%AA%9E%E3%82%BF%E3%82%A4%E3%83%97-%E5%8F%A4%E7%94%B0%E9%9B%84%E4%BB%8B%E3%81%AE%E5%AE%B6%E9%9B%BB%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E9%80%9A%E4%BF%A1/ar-AA2j0ltw",
+   "summary": "",
+   "source": "民爆行业",
+   "origin": "マイナビニュース on MSN",
+   "category": "explosives",
+   "published": "2026-12-06T22:48:29+00:00",
+   "hits": []
+  },
+  {
+   "id": "ee5f148dfc08f077",
+   "title": "A股收评：创业板指跌2.25%，光刻机、民爆、激光产业等概念走弱",
+   "link": "https://finance.eastmoney.com/a/202612073948860893.html",
+   "summary": "",
+   "source": "民爆行业",
+   "origin": "东方财富网财经频道",
+   "category": "explosives",
+   "published": "2026-12-06T17:04:00+00:00",
+   "hits": [
+    "民爆"
+   ]
+  },
+  {
+   "id": "4b04cc9cb826bdc1",
+   "title": "美军高官称中国测试天基武器",
+   "link": "https://cn.nytimes.com/china/20261207/china-tested-space-based-weapon/",
+   "summary": "",
+   "source": "民爆行业",
+   "origin": "纽约时报中文网",
+   "category": "explosives",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "cea9fdf7e993bf50",
+   "title": "A股午评：创业板指半日跌1.53%，民爆、中航系、光刻机等概念走弱",
+   "link": "https://finance.eastmoney.com/a/202612073948782331.html",
+   "summary": "",
+   "source": "民爆行业",
+   "origin": "东方财富网财经频道",
+   "category": "explosives",
+   "published": "2026-12-06T13:32:00+00:00",
+   "hits": [
+    "民爆"
+   ]
+  },
+  {
+   "id": "573852fca85089e4",
+   "title": "Fon soruşturmasında Şahap Kavcıoğlu'nun ifadesi neden alınmadı? Ramazan Başak 11 ...",
+   "link": "https://www.aydinlik.com.tr/haber/sahap-kavcioglunun-ifadesi-neden-alinmadi-15-gunluk-sure-602492",
+   "summary": "",
+   "source": "民爆行业",
+   "origin": "Aydınlık",
+   "category": "explosives",
+   "published": "2026-12-06T11:58:00+00:00",
+   "hits": [],
+   "title_zh": "Fon soruşturmasında Şahap Kavcıoğlu'nun ifadesi neden alınmadı？斋戒月 11 ..."
+  },
+  {
+   "id": "3007284862dfb57f",
+   "title": "突破27℃！舟山今天热情过头！马上反转，降雨、大风、温度暴跌...……",
+   "link": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkcerxp3987178.shtml",
+   "summary": "",
+   "source": "民爆行业",
+   "origin": "新浪财经",
+   "category": "explosives",
+   "published": "2026-12-06T06:54:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "29ce7df5457d7887",
+   "title": "AI硬件，魅族跟风",
+   "link": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcfhvk7075225.shtml",
+   "summary": "",
+   "source": "民爆行业",
+   "origin": "新浪财经",
+   "category": "explosives",
+   "published": "2026-12-06T06:06:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "0d1b4a2f86a2ebab",
+   "title": "Whitney Leavitt’s Broadway Vocals Divide the Internet. Inside the Debate Over Celebrity ...",
+   "link": "https://www.yahoo.com/entertainment/celebrity/articles/whitney-leavitt-broadway-vocals-divide-131054620.html",
+   "summary": "",
+   "source": "民爆行业",
+   "origin": "Yahoo",
+   "category": "explosives",
+   "published": "2026-12-06T05:10:00+00:00",
+   "hits": [],
+   "title_zh": "惠特尼·莱维特 (Whitney Leavitt) 的百老汇歌声在互联网上引起争议。关于名人的争论..."
+  },
+  {
+   "id": "b77fed26d5767bcd",
+   "title": "Johaug i rute til OL-kravet",
+   "link": "https://www.nrk.no/sport/johaug-i-rute-til-ol-kravet-1.18093795",
+   "summary": "",
+   "source": "民爆行业",
+   "origin": "NRK",
+   "category": "explosives",
+   "published": "2026-12-06T00:17:00+00:00",
+   "hits": [],
+   "title_zh": "约豪格·鲁特·奥尔·克拉韦特"
+  },
+  {
+   "id": "c81b55b0e91ecbd4",
+   "title": "Lif Lindesberg kryssade mot Eskil",
+   "link": "https://www.na.se/sport/lif-lindesberg-kryssade-mot-eskil/",
+   "summary": "",
+   "source": "民爆行业",
+   "origin": "Nerikes Allehanda",
+   "category": "explosives",
+   "published": "2026-12-05T08:35:00+00:00",
+   "hits": [],
+   "title_zh": "利夫·林德斯伯格·克里萨德·莫特·埃斯基尔"
+  },
+  {
+   "id": "e3732e92c1ad4f9a",
+   "title": "多重因素导致金价大幅波动",
+   "link": "https://finance.sina.com.cn/money/future/indu/2026-12-07/doc-inkchcyy6755689.shtml",
+   "summary": "",
+   "source": "国内民爆企业",
+   "origin": "新浪财经",
+   "category": "explosives",
+   "published": "2026-12-06T23:55:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "664d711d96121816",
+   "title": "特化集团组建叠加生物制造规划 江南化工迎战略重估",
+   "link": "https://cfi.net.cn/p20261207000533.html",
+   "summary": "",
+   "source": "国内民爆企业",
+   "origin": "中财网",
+   "category": "explosives",
+   "published": "2026-12-06T17:11:00+00:00",
+   "hits": [
+    "江南化工"
+   ]
+  },
+  {
+   "id": "3acf249c8b3bed5c",
+   "title": "国泰集团拟5000万至1亿元回购股份 投建民爆产品智能化生产线",
+   "link": "https://finance.eastmoney.com/a/202612073948799320.html",
+   "summary": "",
+   "source": "国内民爆企业",
+   "origin": "东方财富网财经频道",
+   "category": "explosives",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": [
+    "民爆"
+   ]
+  },
+  {
+   "id": "364f672ddfee92a2",
+   "title": "江南化工触及跌停板，股价报6.78元",
+   "link": "https://ah.ifeng.com/c/8yedhgOuJHp",
+   "summary": "",
+   "source": "国内民爆企业",
+   "origin": "ah.ifeng.com",
+   "category": "explosives",
+   "published": "2026-12-06T14:11:00+00:00",
+   "hits": [
+    "江南化工"
+   ]
+  },
+  {
+   "id": "91cbe74c9ced84e0",
+   "title": "民爆概念震荡走弱 保利联合、北化股份双双跌停",
+   "link": "https://m.nbd.com.cn/articles/2026-12-07/4671441.html",
+   "summary": "",
+   "source": "国内民爆企业",
+   "origin": "每日经济新闻",
+   "category": "explosives",
+   "published": "2026-12-06T11:34:00+00:00",
+   "hits": [
+    "民爆",
+    "保利联合"
+   ]
+  },
+  {
+   "id": "d19b033f84b233fa",
+   "title": "民爆概念板块低开，保利联合触及跌停",
+   "link": "https://feng.ifeng.com/c/8yej0ppbM5l",
+   "summary": "",
+   "source": "国内民爆企业",
+   "origin": "feng.ifeng.com",
+   "category": "explosives",
+   "published": "2026-12-06T11:28:00+00:00",
+   "hits": [
+    "民爆",
+    "保利联合"
+   ]
+  },
+  {
+   "id": "c3b3722cec9117e8",
+   "title": "名表拍卖哪些表最受欢迎？3个维度拆解亿万级成交逻辑+FAQ",
+   "link": "https://cj.sina.com.cn/articles/view/7879777222/1d5abdbc606801p75r",
+   "summary": "",
+   "source": "国内民爆企业",
+   "origin": "cj",
+   "category": "explosives",
+   "published": "2026-12-06T09:57:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "2d8360b41627775f",
+   "title": "乘联分会崔东树：前11月真正新车144款 纯电79款增程45款",
+   "link": "https://www.sohu.com/a/1111100558_121423427",
+   "summary": "",
+   "source": "国内民爆企业",
+   "origin": "搜狐",
+   "category": "explosives",
+   "published": "2026-12-06T09:19:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "3aee5eba2126e837",
+   "title": "大姑姐把外甥户口偷偷迁入我家，我假装知道，半年后征收款下来 ...",
+   "link": "https://www.sohu.com/a/1110806536_122901324",
+   "summary": "",
+   "source": "国内民爆企业",
+   "origin": "搜狐",
+   "category": "explosives",
+   "published": "2026-12-05T08:59:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "40cfebdd321065b0",
+   "title": "泰国总理12天两度访华 经济合作成主线",
+   "link": "https://news.china.com/socialgd/10000169/20261207/50011134.html",
+   "summary": "",
+   "source": "硝酸铵（中文）",
+   "origin": "中华网新闻频道",
+   "category": "explosives",
+   "published": "2026-12-06T12:44:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "6ffe5983fffb5668",
+   "title": "12天内去而复返 泰国贵客再次抵华 高层急商稀土禁令与合作",
+   "link": "https://news.china.com/socialgd/10000169/20261207/50011094_all.html",
+   "summary": "",
+   "source": "硝酸铵（中文）",
+   "origin": "中华网新闻频道",
+   "category": "explosives",
+   "published": "2026-12-06T12:40:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "a0286848be31b851",
+   "title": "When a test becomes a crisis",
+   "link": "https://www.mining.com/when-a-test-becomes-a-crisis/",
+   "summary": "Pakistan's promise to protect its mining sector is being measured again, this time it is inside the fence of the project the promise was largely made for.",
+   "source": "MINING.COM",
+   "origin": "",
+   "category": "mining",
+   "published": "2026-12-06T18:27:50+00:00",
+   "hits": [],
+   "title_zh": "当考试变成危机时",
+   "summary_zh": "巴基斯坦保护其采矿业的承诺正在再次受到衡量，这一次是在该承诺主要针对的项目的范围内。"
+  },
+  {
+   "id": "ef309703edc7792c",
+   "title": "Chinese AHS newcomer RoboNets aims to accelerate growth",
+   "link": "https://im-mining.com/2026/12/06/chinese-ahs-newcomer-robonets-aims-to-accelerate-growth/",
+   "summary": "Hangzhou-based Luobo Wanglian, better known by its brand RoboNets – is an emerging autonomous haulage company in China, aiming to join the ranks of well known established players s…",
+   "source": "International Mining",
+   "origin": "",
+   "category": "mining",
+   "published": "2026-12-06T20:14:55+00:00",
+   "hits": [],
+   "title_zh": "中国AHS新来者RoboNets旨在加速增长",
+   "summary_zh": "总部位于杭州的洛博网联（其品牌 RoboNets 更为人所知）是中国一家新兴的自主运输公司，旨在加入知名老牌运输公司的行列……"
+  },
+  {
+   "id": "cf820e84822846e3",
+   "title": "South Africa confirms deaths of two nationals in Pakistan attack",
+   "link": "https://www.msn.com/en-in/news/news/south-africa-confirms-deaths-of-two-nationals-in-pakistan-attack/ar-AA2j0wDr",
+   "summary": "",
+   "source": "非洲矿业新闻",
+   "origin": "Asianet Newsable on MSN",
+   "category": "mining",
+   "published": "2026-12-06T20:30:15+00:00",
+   "hits": [],
+   "title_zh": "南非确认两名国民在巴基斯坦袭击中死亡"
+  },
+  {
+   "id": "40155f534d36aa8f",
+   "title": "South Africa: Two South Africans Killed in Pakistan Mine Attack - South African News Briefs ...",
+   "link": "https://allafrica.com/stories/202612070187.html",
+   "summary": "",
+   "source": "非洲矿业新闻",
+   "origin": "AllAfrica",
+   "category": "mining",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": [],
+   "title_zh": "南非：两名南非人在巴基斯坦地雷袭击中丧生 - 南非新闻简报..."
+  },
+  {
+   "id": "ba2f0ba526c0db95",
+   "title": "Name change for iconic landmark after 113 years in South Africa, and SABC coming after ...",
+   "link": "https://businesstech.co.za/news/5-things/887913/name-change-for-iconic-landmark-after-113-years-in-south-africa-and-sabc-coming-after-those-who-pay-their-tv-licences/",
+   "summary": "",
+   "source": "非洲矿业新闻",
+   "origin": "BusinessTech",
+   "category": "mining",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": [],
+   "title_zh": "南非标志性地标在成立 113 年后更名，SABC 也在..."
+  },
+  {
+   "id": "4e1592429b7fb12f",
+   "title": "South Africa condemns killing of its nationals in Pakistan; Reko Diq attack raises security ...",
+   "link": "https://www.thestatesman.com/world/south-africa-condemns-killing-of-its-nationals-in-pakistan-reko-diq-attack-raises-security-questions-1503671566.html",
+   "summary": "",
+   "source": "非洲矿业新闻",
+   "origin": "The Statesman",
+   "category": "mining",
+   "published": "2026-12-06T13:22:00+00:00",
+   "hits": [],
+   "title_zh": "南非谴责在巴基斯坦杀害其国民的行为； Reko Diq 攻击提高了安全性..."
+  },
+  {
+   "id": "0c01973da2ecb20d",
+   "title": "UNECA begins work on Africa-specific ESG framework",
+   "link": "https://www.msn.com/en-xl/africa/nigeria/uneca-begins-work-on-africa-specific-esg-framework/ar-AA2iY7fg",
+   "summary": "",
+   "source": "非洲矿业新闻",
+   "origin": "Sunday Trust on MSN",
+   "category": "mining",
+   "published": "2026-12-06T06:10:32+00:00",
+   "hits": [],
+   "title_zh": "UNECA 开始制定针对非洲的 ESG 框架"
+  },
+  {
+   "id": "7aa46610a03cf5c7",
+   "title": "The small town in South Africa known for its record -20 degree temperature, that created ...",
+   "link": "https://businesstech.co.za/news/lifestyle/884477/the-small-town-in-south-africa-known-for-its-record-20-degree-temperature-that-created-one-of-the-countrys-most-iconic-brands/",
+   "summary": "",
+   "source": "非洲矿业新闻",
+   "origin": "BusinessTech",
+   "category": "mining",
+   "published": "2026-12-06T06:00:00+00:00",
+   "hits": [],
+   "title_zh": "南非的这个小镇以其创纪录的 -20 度气温而闻名，这创造了......"
+  },
+  {
+   "id": "53ebe910b27596a2",
+   "title": "South Africa’s defence industry has the power to fuel growth",
+   "link": "https://sundayworld.co.za/business/south-africas-defence-industry-has-the-power-to-fuel-growth/",
+   "summary": "",
+   "source": "非洲矿业新闻",
+   "origin": "Sunday World",
+   "category": "mining",
+   "published": "2026-12-06T01:56:00+00:00",
+   "hits": [],
+   "title_zh": "南非国防工业有能力推动增长"
+  },
+  {
+   "id": "fe4bc277775f77b5",
+   "title": "'Cold-blooded, heinous act of terror': South Africa condemns killing of 2 nationals by BLF ...",
+   "link": "https://www.theweek.in/news/world/2026/12/06/8-hostages-including-2-south-africans-and-an-australian-killed-after-militant-attack-on-copper-gold-mine-in-pakistan.html",
+   "summary": "",
+   "source": "非洲矿业新闻",
+   "origin": "The Week",
+   "category": "mining",
+   "published": "2026-12-05T22:53:00+00:00",
+   "hits": [],
+   "title_zh": "“冷血、令人发指的恐怖行为”：南非谴责 BLF 杀害 2 名国民......"
+  },
+  {
+   "id": "9c7a0d0a10ceffbf",
+   "title": "Rwanda: Mine Workers to Get Protection Against Weather-Related Income Losses",
+   "link": "https://allafrica.com/stories/202612070131.html",
+   "summary": "",
+   "source": "非洲矿业新闻",
+   "origin": "AllAfrica",
+   "category": "mining",
+   "published": "2026-12-05T16:01:00+00:00",
+   "hits": [],
+   "title_zh": "卢旺达：矿工将获得保护，免受与天气相关的收入损失"
+  },
+  {
+   "id": "9d0f6ab802c53b8d",
+   "title": "Bradken’s digital solutions for surface mining",
+   "link": "https://www.australianmining.com.au/bradkens-digital-solutions-for-surface-mining/",
+   "summary": "Bradken SmartRoller is designed to improve undercarriage performance. Image: Bradken Bradken’s ground-engaging tools, mining buckets and undercarriage solutions now offer even more…",
+   "source": "Australian Mining",
+   "origin": "",
+   "category": "mining",
+   "published": "2026-12-07T00:21:23+00:00",
+   "hits": [],
+   "title_zh": "布兰肯的露天采矿数字解决方案",
+   "summary_zh": "Bradken SmartRoller 旨在提高底盘系统性能。图片：Bradken Bradken 的地面挖掘工具、采矿铲斗和底盘系统解决方案现在提供更多……"
+  },
+  {
+   "id": "96e2708cf5791892",
+   "title": "Terra pushes Southwest mineralisation to 850m depth",
+   "link": "https://www.australianmining.com.au/terra-pushes-southwest-mineralisation-to-850m-depth/",
+   "summary": "Image: Anoo/stock.adobe.com Terra Metals has extended mineralisation at its Southwest platinum group metal (PGM), copper and nickel discovery to approximately 850m down-dip, streng…",
+   "source": "Australian Mining",
+   "origin": "",
+   "category": "mining",
+   "published": "2026-12-07T00:05:59+00:00",
+   "hits": [],
+   "title_zh": "Terra 将西南矿化推至 850m 深度",
+   "summary_zh": "图片：Anoo/stock.adobe.com Terra Metals 已将其西南铂族金属 (PGM)、铜和镍矿区的矿化范围扩大到下倾约 850m，加强了…"
+  },
+  {
+   "id": "74b1251134abc27a",
+   "title": "Waratah strikes record 401g/t gold at Consols",
+   "link": "https://www.australianmining.com.au/waratah-strikes-record-401g-t-gold-at-consols/",
+   "summary": "Image: Riski Digital Studio/stock.adobe.com Waratah Minerals has intersected a record 1.1m at 401 grams per tonne (g/t) gold at its Consols prospect in New South Wales, alongside b…",
+   "source": "Australian Mining",
+   "origin": "",
+   "category": "mining",
+   "published": "2026-12-06T23:53:18+00:00",
+   "hits": [],
+   "title_zh": "Waratah 在 Consols 创下 401 克/吨黄金的纪录",
+   "summary_zh": "图片：Riski Digital Studio/stock.adobe.com Waratah Minerals 在新南威尔士州 Consols 矿区发现了 110 万黄金，产量达到每吨 401 克 (g/t)，创下历史新高。"
+  },
+  {
+   "id": "c615d70ea216c8d1",
+   "title": "Austral builds on Enterprise copper success",
+   "link": "https://www.australianmining.com.au/austral-builds-on-enterprise-copper-success/",
+   "summary": "Image: Minakryn Ruslan/stock.adobe.com Austral Resources has reported a 69m copper intersection grading 1.25 per cent at its Enterprise deposit in Queensland, including a higher-gr…",
+   "source": "Australian Mining",
+   "origin": "",
+   "category": "mining",
+   "published": "2026-12-06T23:45:44+00:00",
+   "hits": [],
+   "title_zh": "Austral 以 Enterprise 铜业的成功为基础",
+   "summary_zh": "图片来源：Minakryn Ruslan/stock.adobe.com Austral Resources 报告称，其位于昆士兰州的 Enterprise 矿床有一个 69m 铜交叉点，品位为 1.25%，其中包括一个更高等级的铜交叉点。"
+  },
+  {
+   "id": "6014ad095cef0110",
+   "title": "Red Hill expands Pilbara iron ore royalties in $4.2m deal",
+   "link": "https://www.australianmining.com.au/red-hill-expands-pilbara-iron-ore-royalties-in-4-2m-deal/",
+   "summary": "Image: Parilov / stock.adobe.com Red Hill Minerals has entered into a binding agreement to acquire a one per cent iron ore royalty covering approximately 176 million tonnes of reso…",
+   "source": "Australian Mining",
+   "origin": "",
+   "category": "mining",
+   "published": "2026-12-06T23:40:10+00:00",
+   "hits": [],
+   "title_zh": "Red Hill 以 420 万美元的交易扩大皮尔巴拉铁矿石特许权使用费",
+   "summary_zh": "图片：Parilov / stock.adobe.com Red Hill Minerals 已签订一项具有约束力的协议，将收购 1% 的铁矿石特许权使用费，涵盖约 1.76 亿吨资源……"
+  },
+  {
+   "id": "aaf78efa2cfb6f86",
+   "title": "₦1.5bn gold deal: Who is watching Nigeria’s online gold trade?",
+   "link": "https://www.msn.com/en-xl/money/investment/1-5bn-gold-deal-who-is-watching-nigeria-s-online-gold-trade/ar-AA2j0mVq",
+   "summary": "",
+   "source": "尼日利亚矿业新闻",
+   "origin": "Independent Newspaper Nigeria on MSN",
+   "category": "mining",
+   "published": "2026-12-06T20:01:42+00:00",
+   "hits": [
+    "Nigeria"
+   ],
+   "title_zh": "15亿₦黄金交易：谁在关注尼日利亚的在线黄金交易？"
+  },
+  {
+   "id": "66903b21fb9ae0cd",
+   "title": "Passports, borders and the proof of reform",
+   "link": "https://guardian.ng/opinion/passports-borders-and-the-proof-of-reform/",
+   "summary": "",
+   "source": "尼日利亚矿业新闻",
+   "origin": "The Guardian Nigeria",
+   "category": "mining",
+   "published": "2026-12-06T20:00:00+00:00",
+   "hits": [],
+   "title_zh": "护照、边界和改革证明"
+  },
+  {
+   "id": "187813059f5499e5",
+   "title": "Beyond kinetic response - Nigeria's search for sustainable peace in a decade of fragmented ...",
+   "link": "https://www.msn.com/en-xl/africa/top-stories/beyond-kinetic-response-nigerias-search-for-sustainable-peace-in-a-decade-of-fragmented-conflict/ar-AA2j0hcx",
+   "summary": "",
+   "source": "尼日利亚矿业新闻",
+   "origin": "AllAfrica on MSN",
+   "category": "mining",
+   "published": "2026-12-06T19:28:03+00:00",
+   "hits": [
+    "Nigeria"
+   ],
+   "title_zh": "超越动态反应——尼日利亚在支离破碎的十年中寻求可持续和平......"
+  },
+  {
+   "id": "29ed03be0aa1a2fb",
+   "title": "‘Off the scale’: Lead pollution in NSW worse than Nigeria or Congo",
+   "link": "https://www.smh.com.au/national/nsw/off-the-scale-lead-pollution-in-nsw-worse-than-nigeria-or-congo-20261207-p61k5j.html",
+   "summary": "",
+   "source": "尼日利亚矿业新闻",
+   "origin": "The Sydney Morning Herald",
+   "category": "mining",
+   "published": "2026-12-06T10:00:00+00:00",
+   "hits": [
+    "Nigeria"
+   ],
+   "title_zh": "“超标”：新南威尔士州的铅污染比尼日利亚或刚果更严重"
+  },
+  {
+   "id": "1ec98f503d485788",
+   "title": "Nigeria condemns killing of South Africans in Pakistan",
+   "link": "https://punchng.com/nigeria-condemns-killing-of-south-africans-in-pakistan/",
+   "summary": "",
+   "source": "尼日利亚矿业新闻",
+   "origin": "The Punch",
+   "category": "mining",
+   "published": "2026-12-06T09:56:00+00:00",
+   "hits": [
+    "Nigeria"
+   ],
+   "title_zh": "尼日利亚谴责在巴基斯坦杀害南非人的行为"
+  },
+  {
+   "id": "1a1574bf4e3e2d98",
+   "title": "Zimbabwe gold mines at Gwanda and Kwekwe in a $600m “flagship” investment MoU",
+   "link": "https://energy-news-network.com/industry-news/zimbabwe-gold-mines-duration-gold-crrg-mou/",
+   "summary": "",
+   "source": "尼日利亚矿业新闻",
+   "origin": "energy-news-network",
+   "category": "mining",
+   "published": "2026-12-06T07:00:00+00:00",
+   "hits": [],
+   "title_zh": "津巴布韦关达和奎奎金矿签署价值 6 亿美元的“旗舰”投资谅解备忘录"
+  },
+  {
+   "id": "dbdab0c4966d05b3",
+   "title": "Rwanda mining finance: NCBA Bank Rwanda plans equipment loans for the country’s miners",
+   "link": "https://energy-news-network.com/industry-news/rwanda-mining-finance-ncba-nedbank/",
+   "summary": "",
+   "source": "尼日利亚矿业新闻",
+   "origin": "energy-news-network",
+   "category": "mining",
+   "published": "2026-12-06T03:53:00+00:00",
+   "hits": [],
+   "title_zh": "卢旺达矿业融资：卢旺达 NCBA 银行计划为该国矿工提供设备贷款"
+  },
+  {
+   "id": "f73c801348ac9d85",
+   "title": "Mining Marshals probe: The N2billion allegation still hanging over Reps investigation",
+   "link": "https://pmnewsnigeria.com/2026/12/06/mining-marshals-probe-the-n2billion-allegation-still-hanging-over-reps-investigation/",
+   "summary": "",
+   "source": "尼日利亚矿业新闻",
+   "origin": "P.M. News",
+   "category": "mining",
+   "published": "2026-12-06T02:41:00+00:00",
+   "hits": [],
+   "title_zh": "矿业法警调查：20亿奈拉的指控仍悬而未决"
+  },
+  {
+   "id": "850538e61d535ded",
+   "title": "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To ...",
+   "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-returns-to-washington-as-nvidia-risks-loom-adobe-and-broadcom-earnings-to-keep-investors-clued-in/cN5WaRUR9tu",
+   "summary": "",
+   "source": "黄金市场新闻",
+   "origin": "Stocktwits",
+   "category": "mining",
+   "published": "2026-12-07T00:07:00+00:00",
+   "hits": [],
+   "title_zh": "Nvidia 风险迫在眉睫，黄仁勋返回华盛顿； Adobe 和 Broadcom 盈利..."
+  },
+  {
+   "id": "7361a40fcdedc877",
+   "title": "Gold price prediction 2027: Morgan Stanley has predicted $5,000 per ounce gold rate target ...",
+   "link": "https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-morgan-stanley-ubs-cibc-td-securities-expect-gold-rate-in-india-to-touch-rs-1-60-lakh-11796622730224.html",
+   "summary": "",
+   "source": "黄金市场新闻",
+   "origin": "Mint",
+   "category": "mining",
+   "published": "2026-12-06T23:31:00+00:00",
+   "hits": [],
+   "title_zh": "2027年金价预测：摩根士丹利预测金价目标为每盎司5000美元..."
+  },
+  {
+   "id": "7c2a804680d9f17d",
+   "title": "Gold Rates Today 7 December 2026: Are Gold Prices Rising In India? Check The Rates Of 18K ...",
+   "link": "https://www.jagranjosh.com/general-knowledge/gold-rates-today-7-december-2026-are-gold-prices-rising-in-india-check-the-rates-of-24k-18k-and-22k-gold-across-20-indian-cities-1820014508-1",
+   "summary": "",
+   "source": "黄金市场新闻",
+   "origin": "Jagran Josh",
+   "category": "mining",
+   "published": "2026-12-06T20:14:00+00:00",
+   "hits": [],
+   "title_zh": "今日黄金价格 2026 年 12 月 7 日：印度黄金价格上涨吗？检查 18K 的费率..."
+  },
+  {
+   "id": "55e42121b71c9092",
+   "title": "Gold, silver prices today, 7 December: Market is expecting a 25 bps US Fed rate hike",
+   "link": "https://www.livemint.com/market/commodities/gold-silver-prices-today-7-december-how-may-us-fed-rate-hike-affect-gold-silver-rates-in-india-on-mcx-explained-11796613372637.html",
+   "summary": "",
+   "source": "黄金市场新闻",
+   "origin": "Mint",
+   "category": "mining",
+   "published": "2026-12-06T19:46:00+00:00",
+   "hits": [],
+   "title_zh": "今日黄金、白银价格，12 月 7 日：市场预期美联储加息 25 个基点"
+  },
+  {
+   "id": "2a1c43d071c294ef",
+   "title": "Ramelius Resources Shares Gain 6% in Heaviest Trading Among Gold Miners as Bullion Rally ...",
+   "link": "https://www.ibtimes.com.au/ramelius-resources-shares-rise-gold-rebound-1879932",
+   "summary": "",
+   "source": "黄金市场新闻",
+   "origin": "International Business Times AU",
+   "category": "mining",
+   "published": "2026-12-06T19:36:00+00:00",
+   "hits": [],
+   "title_zh": "随着金条上涨，Ramelius Resources 股价在金矿股交易量最大的交易中上涨 6%"
+  },
+  {
+   "id": "cae89b68dfb16180",
+   "title": "Gold, Silver Rate Today Live Updates: Gold slips from two-week high ahead of Fed rate decision",
+   "link": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-rate-today-live-updates-18k-22-carat-24k-gold-price-10g-silver-cost-per-kg-mcx-comex-etf-stock-precious-metal-gold-prediction-city-wise-cost-latest-gold-news/liveblog/136513461.cms",
+   "summary": "",
+   "source": "黄金市场新闻",
+   "origin": "The Times of India",
+   "category": "mining",
+   "published": "2026-12-06T19:11:00+00:00",
+   "hits": [],
+   "title_zh": "黄金、白银价格今日实时更新：在美联储利率决定之前，金价从两周高点下滑"
+  },
+  {
+   "id": "75052f6f183877ea",
+   "title": "Gold price forecast ahead of Fed interest rate decision and US inflation data",
+   "link": "https://invezz.com/news/2026/12/07/gold-price-forecast-ahead-of-fed-interest-rate-decision-and-us-inflation-data/",
+   "summary": "",
+   "source": "黄金市场新闻",
+   "origin": "Invezz",
+   "category": "mining",
+   "published": "2026-12-06T19:00:00+00:00",
+   "hits": [],
+   "title_zh": "美联储利率决定和美国通胀数据之前的金价预测"
+  },
+  {
+   "id": "e9f509844b779125",
+   "title": "ASX 200 Today: Gold Miners Soar but Bank Slide Threatens Seven-Day Winning Streak Ahead of ...",
+   "link": "https://www.ibtimes.com.au/asx-200-gold-miners-banks-rba-decision-1879942",
+   "summary": "",
+   "source": "黄金市场新闻",
+   "origin": "International Business Times AU",
+   "category": "mining",
+   "published": "2026-12-06T16:53:00+00:00",
+   "hits": [],
+   "title_zh": "今日 ASX 200：金矿股飙升，但银行滑坡威胁到即将到来的七连胜......"
+  },
+  {
+   "id": "39f3a6f36b8ef1cd",
+   "title": "Gold, Silver Prices Today (December 7): Live Updates – Gold declines as traders assess ...",
+   "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14097360.html",
+   "summary": "",
+   "source": "黄金市场新闻",
+   "origin": "Moneycontrol",
+   "category": "mining",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": [],
+   "title_zh": "今日黄金、白银价格（12 月 7 日）：实时更新 – 交易员评估黄金价格下跌..."
+  },
+  {
+   "id": "581768cdf5d24bc5",
+   "title": "Surbiton flags risk of lost franking credits if Gold Fields, Northern Star deal realises",
+   "link": "https://www.miningweekly.com/article/surbiton-flags-risk-of-lost-franking-credits-if-gold-fields-northern-star-deal-realises-2026-12-07",
+   "summary": "",
+   "source": "黄金市场新闻",
+   "origin": "Mining Weekly",
+   "category": "mining",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": [],
+   "title_zh": "瑟比顿表示，如果金田与北极星交易实现，将面临失去红利抵免额的风险"
+  },
+  {
+   "id": "2de7f2a316f945fc",
+   "title": "报告：阿根廷农业和矿业扩张提速",
+   "link": "https://www.msn.cn/zh-cn/money/%E6%8A%95%E8%B5%84/%E6%8A%A5%E5%91%8A-%E9%98%BF%E6%A0%B9%E5%BB%B7%E5%86%9C%E4%B8%9A%E5%92%8C%E7%9F%BF%E4%B8%9A%E6%89%A9%E5%BC%A0%E6%8F%90%E9%80%9F/ar-AA2j0yFv",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "格隆汇 on MSN",
+   "category": "mining",
+   "published": "2026-12-06T23:55:36+00:00",
+   "hits": []
+  },
+  {
+   "id": "f31ecffe01eca129",
+   "title": "“工业维生素”年内涨幅近五成供给 刚性支撑钼价高位运行",
+   "link": "http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261207_3321731.shtml",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "中国经济网",
+   "category": "mining",
+   "published": "2026-12-06T23:44:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "f0b4374b70984231",
+   "title": "巴基斯坦：致命矿场袭击不会劝退投资者",
+   "link": "https://wap.cj.sina.cn/pc/7x24/5262999",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "wap.cj",
+   "category": "mining",
+   "published": "2026-12-06T23:31:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "b6950ae30f9a5161",
+   "title": "演唱会周边为何能卖千万？",
+   "link": "https://www.huxiu.com/article/4910627.html",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "虎嗅网",
+   "category": "mining",
+   "published": "2026-12-06T18:11:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "f6b1de568b0a4977",
+   "title": "铜矿加工费仍处历史低位，有色金属ETF华夏（516650）逆市上涨",
+   "link": "https://news.qq.com/rain/a/20261207A08UR700",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "腾讯网",
+   "category": "mining",
+   "published": "2026-12-06T16:53:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "448223b17f75045a",
+   "title": "矿业出海（五）——中标矿山项目后，工程款真的能收回来吗？",
+   "link": "https://www.sohu.com/a/1111412760_120942243",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "搜狐",
+   "category": "mining",
+   "published": "2026-12-06T16:17:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "b426fb4068d1acc8",
+   "title": "港股黄金股走强 赤峰黄金、潼关黄金双双涨超7%",
+   "link": "https://finance.eastmoney.com/a/202612073948707074.html",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "东方财富网财经频道",
+   "category": "mining",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "00897697c16e30b8",
+   "title": "恒生指数开盘涨0.29%，恒生科技指数涨0.01%",
+   "link": "https://m.21jingji.com/article/20261207/herald/361a8f9abf8538f322a3394704c7439b.html",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "21财经",
+   "category": "mining",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "14e035447142d267",
+   "title": "博时中证有色金属矿业主题ETF（562450）2026年12月7日申赎清单调整 ...",
+   "link": "https://finance.sina.com.cn/money/fund/aiassistant/etfssqd/2026-12-07/doc-inkchcza3540668.shtml",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "新浪财经",
+   "category": "mining",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "bd0f59ce7c4f5406",
+   "title": "汇丰下调金矿股2027年盈测19%至26% 紫金黄金国际降级",
+   "link": "https://www.guandian.cn/article/20261207/638409.html",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "观点网",
+   "category": "mining",
+   "published": "2026-12-06T15:33:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "b5834629832b0c2d",
+   "title": "后量子加密风险预警促使黄金与比特币脱钩 CNMC金矿上涨5.2%",
+   "link": "https://www.businesstimes.com.sg/zh-hans/companies-markets/cnmc-goldmine-rises-5-2-gold-decouples-bitcoin-amid-warnings-post-quantum-encryption-risks",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "The Business Times",
+   "category": "mining",
+   "published": "2026-12-06T14:43:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "35d1f06db1896be9",
+   "title": "恒誉科技3亿元低度钛矿制备高端富钛材料项目开工",
+   "link": "https://www.eeo.com.cn/2026/1207/1116153.shtml",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "经济观察网",
+   "category": "mining",
+   "published": "2026-12-06T14:04:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "c8cda1be24627488",
+   "title": "开滦集团唐山矿业公司扎实推进冬季“四防”工作",
+   "link": "https://feng.ifeng.com/c/8yeuIQCaTRN",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "feng.ifeng.com",
+   "category": "mining",
+   "published": "2026-12-06T13:59:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "cade9413c87231bf",
+   "title": "有色金属矿业板块走强，矿业ETF国泰（561330）标的指数涨2%",
+   "link": "https://news.ifeng.com/c/8yerwuPxNDG",
+   "summary": "",
+   "source": "中文矿业新闻",
+   "origin": "凤凰网资讯频道",
+   "category": "mining",
+   "published": "2026-12-06T13:25:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "de9e873ad9967df9",
+   "title": "Apple could build an App Store for AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party ext…",
+   "source": "The Verge · AI",
+   "origin": "",
+   "category": "ai",
+   "published": "2026-12-06T19:11:59+00:00",
+   "hits": [],
+   "title_zh": "苹果可以为人工智能代理建立一个应用商店",
+   "summary_zh": "我们知道苹果正在竞相将 Siri 转变为完全代理的人工智能聊天机器人，并正在努力将其与第三方服务集成。有人猜测那些第三方分机……"
+  },
+  {
+   "id": "59c6f2f7c7dfd345",
+   "title": "YouTube is demonetizing AI music",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-…",
+   "source": "The Verge · AI",
+   "origin": "",
+   "category": "ai",
+   "published": "2026-12-06T16:21:15+00:00",
+   "hits": [],
+   "title_zh": "YouTube 正在取消人工智能音乐的货币化",
+   "summary_zh": "YouTube 正在其平台上取消人工智能生成的音乐的货币化。在此之前，包括 Tidal 和 Deezer 在内的其他流媒体平台已采取措施删除大部分人工智能......"
+  },
+  {
+   "id": "21811669dfc5d265",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into to…",
+   "source": "Simon Willison",
+   "origin": "",
+   "category": "ai",
+   "published": "2026-12-07T05:33:18+00:00",
+   "hits": [],
+   "title_zh": "LLM UI 气味以及如何避免它们",
+   "summary_zh": "LLM UI 气味以及如何避免它们 每个人都熟悉 LLM 生成的文本的内容 - “值得命名”、“没有 X，没有 Y”、“这就是为什么 X 很重要”等。你越倾向于……"
+  },
+  {
+   "id": "e9a5d0e989d3121e",
+   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, runni…",
+   "source": "Simon Willison",
+   "origin": "",
+   "category": "ai",
+   "published": "2026-12-06T21:40:29+00:00",
+   "hits": [],
+   "title_zh": "Datasette 应用程序 - 根据 Datasette 中的数据构建自定义 HTML+JS 应用程序（Datasette Advent Day 6）",
+   "summary_zh": "Datasette 应用程序 - 根据 Datasette 中的数据构建自定义 HTML+JS 应用程序（Datasette Advent Day 6） Datasette 应用程序是位于 Datasette 内部的 HTML+JavaScript 应用程序，运行…"
+  },
+  {
+   "id": "bea038384b301883",
+   "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+   "link": "https://www.qbitai.com/2026/12/515687.html",
+   "summary": "奥特曼：我根本没派活",
+   "source": "量子位",
+   "origin": "",
+   "category": "ai",
+   "published": "2026-12-07T06:21:22+00:00",
+   "hits": []
+  },
+  {
+   "id": "f3e30d8cdb28d16f",
+   "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+   "link": "https://www.qbitai.com/2026/12/515669.html",
+   "summary": "模型、数据、训练框架都开源了",
+   "source": "量子位",
+   "origin": "",
+   "category": "ai",
+   "published": "2026-12-07T04:55:49+00:00",
+   "hits": []
+  },
+  {
+   "id": "2c1811272b1bfd34",
+   "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+   "link": "https://www.qbitai.com/2026/12/515661.html",
+   "summary": "大规模回环DiT视频生成模型即将发布",
+   "source": "量子位",
+   "origin": "",
+   "category": "ai",
+   "published": "2026-12-07T03:48:56+00:00",
+   "hits": []
+  },
+  {
+   "id": "50551158097fcf7d",
+   "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+   "link": "https://www.qbitai.com/2026/12/515631.html",
+   "summary": "千禧年七大难题在ShoaI开启全网直播",
+   "source": "量子位",
+   "origin": "",
+   "category": "ai",
+   "published": "2026-12-07T03:47:18+00:00",
+   "hits": []
+  },
+  {
+   "id": "fd7bf98e68ed0b92",
+   "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+   "link": "https://www.qbitai.com/2026/12/515608.html",
+   "summary": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕",
+   "source": "量子位",
+   "origin": "",
+   "category": "ai",
+   "published": "2026-12-07T03:25:08+00:00",
+   "hits": []
+  },
+  {
+   "id": "e730f935f50858d9",
+   "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+   "link": "https://www.qbitai.com/2026/12/515577.html",
+   "summary": "",
+   "source": "量子位",
+   "origin": "",
+   "category": "ai",
+   "published": "2026-12-05T16:56:54+00:00",
+   "hits": []
+  },
+  {
+   "id": "ea0289ea01b6bfe3",
+   "title": "首个信息通信行业反诈自律公约发布",
+   "link": "https://cj.sina.com.cn/articles/view/5953190046/162d6789e06703yul1",
+   "summary": "",
+   "source": "中文 AI 新闻",
+   "origin": "cj",
+   "category": "ai",
+   "published": "2026-12-06T22:47:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "667c56a6ffee93c7",
+   "title": "中国电信正式发布天衍量子计算智能云平台",
+   "link": "https://www.bihainews.com/bhn-bulletin/ckcj/780938.html",
+   "summary": "",
+   "source": "中文 AI 新闻",
+   "origin": "bihainews",
+   "category": "ai",
+   "published": "2026-12-06T20:51:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "4fab894145ab10b2",
+   "title": "中国电信发布天衍量子计算智能云平台",
+   "link": "https://finance.eastmoney.com/a/202612073948795263.html",
+   "summary": "",
+   "source": "中文 AI 新闻",
+   "origin": "东方财富网财经频道",
+   "category": "ai",
+   "published": "2026-12-06T16:00:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "11a9321078981239",
+   "title": "港股AI应用行情再度升温，MiniMax新模型发布",
+   "link": "https://feng.ifeng.com/c/8yeqMwN4Vyq",
+   "summary": "",
+   "source": "中文 AI 新闻",
+   "origin": "feng.ifeng.com",
+   "category": "ai",
+   "published": "2026-12-06T12:55:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "a5b27501b6e6b0ac",
+   "title": "特多发布人工智能评估报告，拟打造统一数字公共服务门户利好",
+   "link": "https://news.10jqka.com.cn/20261207/c682594623.shtml",
+   "summary": "",
+   "source": "中文 AI 新闻",
+   "origin": "同花顺财经",
+   "category": "ai",
+   "published": "2026-12-06T11:01:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "aa0ef043983aebc1",
+   "title": "MiniMax发布M4大模型并自研稀疏注意力机制MSA，突破HBM瓶颈优化AI基建",
+   "link": "https://www.smarthey.com/detail/210085802620.html",
+   "summary": "",
+   "source": "中文 AI 新闻",
+   "origin": "smarthey",
+   "category": "ai",
+   "published": "2026-12-06T10:53:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "48eb6e15469989c9",
+   "title": "中国电信发布2850亿参数MoE大模型 全程国产芯片训练",
+   "link": "https://www.msn.com/zh-cn/%E6%8A%80%E6%9C%AF/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E4%B8%AD%E5%9B%BD%E7%94%B5%E4%BF%A1%E5%8F%91%E5%B8%832850%E4%BA%BF%E5%8F%82%E6%95%B0moe%E5%A4%A7%E6%A8%A1%E5%9E%8B-%E5%85%A8%E7%A8%8B%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E8%AE%AD%E7%BB%83/ar-AA2iXvqH",
+   "summary": "",
+   "source": "中文 AI 新闻",
+   "origin": "ITBear科技资讯 on MSN",
+   "category": "ai",
+   "published": "2026-12-05T22:36:50+00:00",
+   "hits": []
+  },
+  {
+   "id": "88fd5d37bd3731fe",
+   "title": "量智融合开启新征程 中国电信发布天衍量子计算智能云平台",
+   "link": "https://cj.sina.com.cn/articles/view/1899058774/7131565600101mata",
+   "summary": "",
+   "source": "中文 AI 新闻",
+   "origin": "cj",
+   "category": "ai",
+   "published": "2026-12-05T04:05:00+00:00",
+   "hits": []
+  },
+  {
+   "id": "697d72a8b4d2e388",
+   "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+   "link": "https://chetaslua.github.io/pelican-ride/",
+   "summary": "Article URL: https://chetaslua.github.io/pelican-ride/ Comments URL: https://news.ycombinator.com/item?id=50790743 Points: 389 # Comments: 83",
+   "source": "Hacker News 热门",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-07T03:41:28+00:00",
+   "hits": [],
+   "title_zh": "Pelican Ride – 骑在自行车上的 3D ASCII 鹈鹕，以单个渲染",
+   "summary_zh": "文章网址：https://chetaslua.github.io/pelican-ride/ 评论网址：https://news.ycombinator.com/item?id=50790743 积分：389 # 评论：83"
+  },
+  {
+   "id": "6eb8e07389651902",
+   "title": "Anonymous Lean proof of resolution of singularities",
+   "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 349 # Comments: 198",
+   "source": "Hacker News 热门",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-07T01:58:58+00:00",
+   "hits": [],
+   "title_zh": "奇点解析的匿名精益证明",
+   "summary_zh": "文章网址：https://www.math.ias.edu/~bhatt/resolutions/index.html 评论网址：https://news.ycombinator.com/item?id=50790089 积分：349 # 评论：198"
+  },
+  {
+   "id": "597141b7e5cc75ae",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "link": "https://twitter.com/game00dev/status/2129709935953076495",
+   "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 349 # Comments: 90",
+   "source": "Hacker News 热门",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T22:53:09+00:00",
+   "hits": [],
+   "title_zh": "克劳德现在燃烧你自己的代币，为 Anthropic 准备错误报告",
+   "summary_zh": "文章网址：https://twitter.com/game00dev/status/2129709935953076495 评论网址：https://news.ycombinator.com/item?id=50788769 积分：349 # 评论：90"
+  },
+  {
+   "id": "2fd1b547f226cc83",
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points:…",
+   "source": "Hacker News 热门",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T20:29:13+00:00",
+   "hits": [],
+   "title_zh": "美国国家安全局（NSA）权衡对人工智能驱动的加密工作的限制",
+   "summary_zh": "文章网址：https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ 评论网址：https://news.ycombinator.com/item?id=50787397 积分：..."
+  },
+  {
+   "id": "9365393c5cb822b2",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 622 # Comments: 35…",
+   "source": "Hacker News 热门",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T20:21:36+00:00",
+   "hits": [],
+   "title_zh": "卢特尼克过多地干预 Nvidia 的调查，以至于他的副手去了联邦调查局 (FBI)",
+   "summary_zh": "文章网址：https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi 评论网址：https://news.ycombinator.com/item?id=50787332 积分：622 # 评论：35…"
+  },
+  {
+   "id": "0d84139e1919899a",
+   "title": "How fast can you break an elliptic curve?",
+   "link": "https://ecdlp.live/",
+   "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 258 # Comments: 77",
+   "source": "Hacker News 热门",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T17:44:04+00:00",
+   "hits": [],
+   "title_zh": "你能多快打破椭圆曲线？",
+   "summary_zh": "文章网址：https://ecdlp.live/ 评论网址：https://news.ycombinator.com/item?id=50785772 积分：258 # 评论：77"
+  },
+  {
+   "id": "6fab362a94cc680a",
+   "title": "Cracking the cryptogram in a Zürich law firm's window",
+   "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+   "summary": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 507 # Comments: 79",
+   "source": "Hacker News 热门",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T16:20:37+00:00",
+   "hits": [],
+   "title_zh": "破解苏黎世一家律师事务所窗口的密码",
+   "summary_zh": "文章网址：https://www.dogatekin.com/blog/zurich-cryptogram/ 评论网址：https://news.ycombinator.com/item?id=50785014 积分：507 # 评论：79"
+  },
+  {
+   "id": "f2d94beae2b6d679",
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 871 # Comments: 308",
+   "source": "Hacker News 热门",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T16:04:41+00:00",
+   "hits": [],
+   "title_zh": "使开源模型成为数学家可靠的研究助手",
+   "summary_zh": "文章网址：https://hy.tencent.ai/research/hymath?langVersion=en 评论网址：https://news.ycombinator.com/item?id=50784883 积分：871 # 评论数：308"
+  },
+  {
+   "id": "ee15c5b8f713bdb5",
+   "title": "LLM UI smells and how to avoid them",
+   "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 917 # Comments: 301",
+   "source": "Hacker News 热门",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T13:36:11+00:00",
+   "hits": [],
+   "title_zh": "LLM UI 气味以及如何避免它们",
+   "summary_zh": "文章网址：https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb 评论网址：https://news.ycombinator.com/item?id=50783703 积分：917 # 评论：301"
+  },
+  {
+   "id": "961e0cb6628c16dc",
+   "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+   "link": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+   "summary": "https://edc.intel.com/content/www/us/en/design/ipla/software... https://edc.intel.com/content/www/us/en/design/products/plat... https://edc.intel.com/content/www/us/en/design/produ…",
+   "source": "Hacker News 热门",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T07:53:47+00:00",
+   "hits": [],
+   "title_zh": "英特尔确认多代 CPU 存在超线程缺陷",
+   "summary_zh": "https://edc.intel.com/content/www/us/en/design/ipla/software... https://edc.intel.com/content/www/us/en/design/products/plat... https://edc.intel.com/content/www/us/en/design/produ..."
+  },
+  {
+   "id": "62002a6aa33e2aa6",
+   "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+   "link": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers …",
+   "source": "InfoQ",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-07T07:51:00+00:00",
+   "hits": [],
+   "title_zh": "AWS 重新推出 Amplify 作为具有 Postgres 和代理驱动部署的全栈平台",
+   "summary_zh": "AWS 重新推出了 Amplify，将其作为一项服务捆绑了 Web 托管、托管 PostgreSQL、身份验证和与 PostgREST 兼容的数据 API，并按月固定套餐。专为开发人员打造……"
+  },
+  {
+   "id": "e0b5f0e141ad6f19",
+   "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+   "link": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text. It adds bidirectional function calls, mixed component catal…",
+   "source": "InfoQ",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-07T06:39:00+00:00",
+   "hits": [],
+   "title_zh": "Google 发布 A2UI 1.0，支持代理驱动接口的双向函数调用",
+   "summary_zh": "谷歌发布了 A2UI 1.0 版本，这是一种开放协议，可以让 AI 代理返回交互界面而不是文本。它添加了双向函数调用、混合组件目录……"
+  },
+  {
+   "id": "af791d9eeb7428ac",
+   "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+   "link": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing ne…",
+   "source": "InfoQ",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T20:07:00+00:00",
+   "hits": [],
+   "title_zh": "AWS re:Invent 2026：人工智能代理、基础设施和数据库是亮点",
+   "summary_zh": "2026 年版 AWS re:Invent 于 11 月 30 日至 12 月 4 日在拉斯维加斯举行。人工智能在公告中占据显着位置，AWS 推出了新的……"
+  },
+  {
+   "id": "1bf9e2d7aa9cea91",
+   "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+   "link": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go. This tool enables platform teams to manage connection pooling, routing, and des…",
+   "source": "InfoQ",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T18:10:00+00:00",
+   "hits": [],
+   "title_zh": "Datadog 开源 PG 代理以统一 PostgreSQL 池化和路由",
+   "summary_zh": "Datadog 有开源的 PG Proxy、PostgreSQL 代理和 Go 中的事务级连接池。该工具使平台团队能够管理连接池、路由和设计……"
+  },
+  {
+   "id": "1f1d106ca9c7643a",
+   "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+   "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+   "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+   "source": "Ars Technica",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T17:29:12+00:00",
+   "hits": [],
+   "title_zh": "Prime Video 在巴西 CCXP 上发布了 Vought Rising 预告片",
+   "summary_zh": "“我们将把你从军事工具变成繁荣的象征。”"
+  },
+  {
+   "id": "35b2ebacda12725b",
+   "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+   "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+   "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+   "source": "Ars Technica",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T12:15:42+00:00",
+   "hits": [],
+   "title_zh": "Steam 取消 Next Fest 让独立开发者陷入困境",
+   "summary_zh": "对于“濒临破产”的开发商来说，再等四个月并不是一个选择。"
+  },
+  {
+   "id": "68da3bcc441dd251",
+   "title": "工作多年后，还有必要再读一个硕士吗？",
+   "link": "https://sspai.com/post/120120",
+   "summary": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。 查看全文",
+   "source": "少数派",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-07T07:00:15+00:00",
+   "hits": []
+  },
+  {
+   "id": "a6231ca0de00846c",
+   "title": "LaunchOS：原生的启动台，给念旧的你",
+   "link": "https://sspai.com/post/103701",
+   "summary": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。 查看全文",
+   "source": "少数派",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-07T02:32:45+00:00",
+   "hits": []
+  },
+  {
+   "id": "5ab3f270b916ff62",
+   "title": "派早报：特斯拉 FSD 在中国落地",
+   "link": "https://sspai.com/post/120108",
+   "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+   "source": "少数派",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T23:28:19+00:00",
+   "hits": []
+  },
+  {
+   "id": "d81407d48b2cc185",
+   "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+   "link": "https://sspai.com/post/119330",
+   "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+   "source": "少数派",
+   "origin": "",
+   "category": "tech",
+   "published": "2026-12-06T07:16:26+00:00",
+   "hits": []
+  }
+ ],
+ "clusters": [
+  {
+   "category": "mining",
+   "title": "Nigeria condemns killing of South Africans in Pakistan",
+   "rep": "1ec98f503d485788",
+   "link": "https://punchng.com/nigeria-condemns-killing-of-south-africans-in-pakistan/",
+   "items": [
+    "cf820e84822846e3",
+    "40155f534d36aa8f",
+    "4e1592429b7fb12f",
+    "1ec98f503d485788",
+    "fe4bc277775f77b5"
+   ],
+   "sources": 5,
+   "hits": [
+    "Nigeria"
+   ],
+   "latest": "2026-12-06T20:30:15+00:00",
+   "score": 19.0,
+   "id": "c0"
+  },
+  {
+   "category": "explosives",
+   "title": "民爆概念板块低开，保利联合触及跌停",
+   "rep": "d19b033f84b233fa",
+   "link": "https://feng.ifeng.com/c/8yej0ppbM5l",
+   "items": [
+    "91cbe74c9ced84e0",
+    "d19b033f84b233fa"
+   ],
+   "sources": 2,
+   "hits": [
+    "保利联合",
+    "民爆"
+   ],
+   "latest": "2026-12-06T11:34:00+00:00",
+   "score": 12.0,
+   "id": "c1"
+  },
+  {
+   "category": "ai",
+   "title": "中国电信发布天衍量子计算智能云平台",
+   "rep": "4fab894145ab10b2",
+   "link": "https://finance.eastmoney.com/a/202612073948795263.html",
+   "items": [
+    "667c56a6ffee93c7",
+    "4fab894145ab10b2",
+    "88fd5d37bd3731fe"
+   ],
+   "sources": 3,
+   "hits": [],
+   "latest": "2026-12-06T20:51:00+00:00",
+   "score": 9.0,
+   "id": "c2"
+  },
+  {
+   "category": "explosives",
+   "title": "特化集团组建叠加生物制造规划 江南化工迎战略重估",
+   "rep": "664d711d96121816",
+   "link": "https://cfi.net.cn/p20261207000533.html",
+   "items": [
+    "664d711d96121816"
+   ],
+   "sources": 1,
+   "hits": [
+    "江南化工"
+   ],
+   "latest": "2026-12-06T17:11:00+00:00",
+   "score": 9.0,
+   "id": "c3"
+  },
+  {
+   "category": "explosives",
+   "title": "A股收评：创业板指跌2.25%，光刻机、民爆、激光产业等概念走弱",
+   "rep": "ee5f148dfc08f077",
+   "link": "https://finance.eastmoney.com/a/202612073948860893.html",
+   "items": [
+    "ee5f148dfc08f077"
+   ],
+   "sources": 1,
+   "hits": [
+    "民爆"
+   ],
+   "latest": "2026-12-06T17:04:00+00:00",
+   "score": 9.0,
+   "id": "c4"
+  },
+  {
+   "category": "explosives",
+   "title": "国泰集团拟5000万至1亿元回购股份 投建民爆产品智能化生产线",
+   "rep": "3acf249c8b3bed5c",
+   "link": "https://finance.eastmoney.com/a/202612073948799320.html",
+   "items": [
+    "3acf249c8b3bed5c"
+   ],
+   "sources": 1,
+   "hits": [
+    "民爆"
+   ],
+   "latest": "2026-12-06T16:00:00+00:00",
+   "score": 9.0,
+   "id": "c5"
+  },
+  {
+   "category": "explosives",
+   "title": "江南化工触及跌停板，股价报6.78元",
+   "rep": "364f672ddfee92a2",
+   "link": "https://ah.ifeng.com/c/8yedhgOuJHp",
+   "items": [
+    "364f672ddfee92a2"
+   ],
+   "sources": 1,
+   "hits": [
+    "江南化工"
+   ],
+   "latest": "2026-12-06T14:11:00+00:00",
+   "score": 9.0,
+   "id": "c6"
+  },
+  {
+   "category": "explosives",
+   "title": "A股午评：创业板指半日跌1.53%，民爆、中航系、光刻机等概念走弱",
+   "rep": "cea9fdf7e993bf50",
+   "link": "https://finance.eastmoney.com/a/202612073948782331.html",
+   "items": [
+    "cea9fdf7e993bf50"
+   ],
+   "sources": 1,
+   "hits": [
+    "民爆"
+   ],
+   "latest": "2026-12-06T13:32:00+00:00",
+   "score": 9.0,
+   "id": "c7"
+  },
+  {
+   "category": "explosives",
+   "title": "Dyno Nobel (ASX:DNL): ASX 100 Explosives Group Reveals Which Regions Led Its Result",
+   "rep": "1af255066cd219b6",
+   "link": "https://kalkinemedia.com/au/stocks/industrial/dyno-nobel-asxdnl-asx-100-explosives-group-reveals-which-regions-led-its-result",
+   "items": [
+    "1af255066cd219b6"
+   ],
+   "sources": 1,
+   "hits": [
+    "Dyno Nobel"
+   ],
+   "latest": "2026-12-06T13:20:00+00:00",
+   "score": 9.0,
+   "id": "c8"
+  },
+  {
+   "category": "ai",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "rep": "21811669dfc5d265",
+   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "items": [
+    "21811669dfc5d265",
+    "ee15c5b8f713bdb5"
+   ],
+   "sources": 2,
+   "hits": [],
+   "latest": "2026-12-07T05:33:18+00:00",
+   "score": 7.0,
+   "id": "c9"
+  },
+  {
+   "category": "mining",
+   "title": "₦1.5bn gold deal: Who is watching Nigeria’s online gold trade?",
+   "rep": "aaf78efa2cfb6f86",
+   "link": "https://www.msn.com/en-xl/money/investment/1-5bn-gold-deal-who-is-watching-nigeria-s-online-gold-trade/ar-AA2j0mVq",
+   "items": [
+    "aaf78efa2cfb6f86"
+   ],
+   "sources": 1,
+   "hits": [
+    "Nigeria"
+   ],
+   "latest": "2026-12-06T20:01:42+00:00",
+   "score": 7.0,
+   "id": "c10"
+  },
+  {
+   "category": "mining",
+   "title": "Beyond kinetic response - Nigeria's search for sustainable peace in a decade of fragmented ...",
+   "rep": "187813059f5499e5",
+   "link": "https://www.msn.com/en-xl/africa/top-stories/beyond-kinetic-response-nigerias-search-for-sustainable-peace-in-a-decade-of-fragmented-conflict/ar-AA2j0hcx",
+   "items": [
+    "187813059f5499e5"
+   ],
+   "sources": 1,
+   "hits": [
+    "Nigeria"
+   ],
+   "latest": "2026-12-06T19:28:03+00:00",
+   "score": 7.0,
+   "id": "c11"
+  },
+  {
+   "category": "mining",
+   "title": "‘Off the scale’: Lead pollution in NSW worse than Nigeria or Congo",
+   "rep": "29ed03be0aa1a2fb",
+   "link": "https://www.smh.com.au/national/nsw/off-the-scale-lead-pollution-in-nsw-worse-than-nigeria-or-congo-20261207-p61k5j.html",
+   "items": [
+    "29ed03be0aa1a2fb"
+   ],
+   "sources": 1,
+   "hits": [
+    "Nigeria"
+   ],
+   "latest": "2026-12-06T10:00:00+00:00",
+   "score": 7.0,
+   "id": "c12"
+  },
+  {
+   "category": "tech",
+   "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+   "rep": "62002a6aa33e2aa6",
+   "link": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "items": [
+    "62002a6aa33e2aa6"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T07:51:00+00:00",
+   "score": 4.0,
+   "id": "c13"
+  },
+  {
+   "category": "tech",
+   "title": "工作多年后，还有必要再读一个硕士吗？",
+   "rep": "68da3bcc441dd251",
+   "link": "https://sspai.com/post/120120",
+   "items": [
+    "68da3bcc441dd251"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T07:00:15+00:00",
+   "score": 4.0,
+   "id": "c14"
+  },
+  {
+   "category": "tech",
+   "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+   "rep": "e0b5f0e141ad6f19",
+   "link": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "items": [
+    "e0b5f0e141ad6f19"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T06:39:00+00:00",
+   "score": 4.0,
+   "id": "c15"
+  },
+  {
+   "category": "ai",
+   "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+   "rep": "bea038384b301883",
+   "link": "https://www.qbitai.com/2026/12/515687.html",
+   "items": [
+    "bea038384b301883"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T06:21:22+00:00",
+   "score": 4.0,
+   "id": "c16"
+  },
+  {
+   "category": "ai",
+   "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+   "rep": "f3e30d8cdb28d16f",
+   "link": "https://www.qbitai.com/2026/12/515669.html",
+   "items": [
+    "f3e30d8cdb28d16f"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T04:55:49+00:00",
+   "score": 4.0,
+   "id": "c17"
+  },
+  {
+   "category": "ai",
+   "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+   "rep": "2c1811272b1bfd34",
+   "link": "https://www.qbitai.com/2026/12/515661.html",
+   "items": [
+    "2c1811272b1bfd34"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T03:48:56+00:00",
+   "score": 4.0,
+   "id": "c18"
+  },
+  {
+   "category": "ai",
+   "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+   "rep": "50551158097fcf7d",
+   "link": "https://www.qbitai.com/2026/12/515631.html",
+   "items": [
+    "50551158097fcf7d"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T03:47:18+00:00",
+   "score": 4.0,
+   "id": "c19"
+  },
+  {
+   "category": "tech",
+   "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+   "rep": "697d72a8b4d2e388",
+   "link": "https://chetaslua.github.io/pelican-ride/",
+   "items": [
+    "697d72a8b4d2e388"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T03:41:28+00:00",
+   "score": 4.0,
+   "id": "c20"
+  },
+  {
+   "category": "ai",
+   "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+   "rep": "fd7bf98e68ed0b92",
+   "link": "https://www.qbitai.com/2026/12/515608.html",
+   "items": [
+    "fd7bf98e68ed0b92"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T03:25:08+00:00",
+   "score": 4.0,
+   "id": "c21"
+  },
+  {
+   "category": "tech",
+   "title": "LaunchOS：原生的启动台，给念旧的你",
+   "rep": "a6231ca0de00846c",
+   "link": "https://sspai.com/post/103701",
+   "items": [
+    "a6231ca0de00846c"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T02:32:45+00:00",
+   "score": 4.0,
+   "id": "c22"
+  },
+  {
+   "category": "tech",
+   "title": "Anonymous Lean proof of resolution of singularities",
+   "rep": "6eb8e07389651902",
+   "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "items": [
+    "6eb8e07389651902"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T01:58:58+00:00",
+   "score": 4.0,
+   "id": "c23"
+  },
+  {
+   "category": "mining",
+   "title": "Bradken’s digital solutions for surface mining",
+   "rep": "9d0f6ab802c53b8d",
+   "link": "https://www.australianmining.com.au/bradkens-digital-solutions-for-surface-mining/",
+   "items": [
+    "9d0f6ab802c53b8d"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T00:21:23+00:00",
+   "score": 4.0,
+   "id": "c24"
+  },
+  {
+   "category": "mining",
+   "title": "Terra pushes Southwest mineralisation to 850m depth",
+   "rep": "96e2708cf5791892",
+   "link": "https://www.australianmining.com.au/terra-pushes-southwest-mineralisation-to-850m-depth/",
+   "items": [
+    "96e2708cf5791892"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T00:05:59+00:00",
+   "score": 4.0,
+   "id": "c25"
+  },
+  {
+   "category": "mining",
+   "title": "Waratah strikes record 401g/t gold at Consols",
+   "rep": "74b1251134abc27a",
+   "link": "https://www.australianmining.com.au/waratah-strikes-record-401g-t-gold-at-consols/",
+   "items": [
+    "74b1251134abc27a"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T23:53:18+00:00",
+   "score": 4.0,
+   "id": "c26"
+  },
+  {
+   "category": "mining",
+   "title": "Austral builds on Enterprise copper success",
+   "rep": "c615d70ea216c8d1",
+   "link": "https://www.australianmining.com.au/austral-builds-on-enterprise-copper-success/",
+   "items": [
+    "c615d70ea216c8d1"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T23:45:44+00:00",
+   "score": 4.0,
+   "id": "c27"
+  },
+  {
+   "category": "mining",
+   "title": "Red Hill expands Pilbara iron ore royalties in $4.2m deal",
+   "rep": "6014ad095cef0110",
+   "link": "https://www.australianmining.com.au/red-hill-expands-pilbara-iron-ore-royalties-in-4-2m-deal/",
+   "items": [
+    "6014ad095cef0110"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T23:40:10+00:00",
+   "score": 4.0,
+   "id": "c28"
+  },
+  {
+   "category": "tech",
+   "title": "派早报：特斯拉 FSD 在中国落地",
+   "rep": "5ab3f270b916ff62",
+   "link": "https://sspai.com/post/120108",
+   "items": [
+    "5ab3f270b916ff62"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T23:28:19+00:00",
+   "score": 4.0,
+   "id": "c29"
+  },
+  {
+   "category": "tech",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "rep": "597141b7e5cc75ae",
+   "link": "https://twitter.com/game00dev/status/2129709935953076495",
+   "items": [
+    "597141b7e5cc75ae"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T22:53:09+00:00",
+   "score": 4.0,
+   "id": "c30"
+  },
+  {
+   "category": "ai",
+   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "rep": "e9a5d0e989d3121e",
+   "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "items": [
+    "e9a5d0e989d3121e"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T21:40:29+00:00",
+   "score": 4.0,
+   "id": "c31"
+  },
+  {
+   "category": "tech",
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "rep": "2fd1b547f226cc83",
+   "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "items": [
+    "2fd1b547f226cc83"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T20:29:13+00:00",
+   "score": 4.0,
+   "id": "c32"
+  },
+  {
+   "category": "tech",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "rep": "9365393c5cb822b2",
+   "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "items": [
+    "9365393c5cb822b2"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T20:21:36+00:00",
+   "score": 4.0,
+   "id": "c33"
+  },
+  {
+   "category": "mining",
+   "title": "Chinese AHS newcomer RoboNets aims to accelerate growth",
+   "rep": "ef309703edc7792c",
+   "link": "https://im-mining.com/2026/12/06/chinese-ahs-newcomer-robonets-aims-to-accelerate-growth/",
+   "items": [
+    "ef309703edc7792c"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T20:14:55+00:00",
+   "score": 4.0,
+   "id": "c34"
+  },
+  {
+   "category": "tech",
+   "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+   "rep": "af791d9eeb7428ac",
+   "link": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "items": [
+    "af791d9eeb7428ac"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T20:07:00+00:00",
+   "score": 4.0,
+   "id": "c35"
+  },
+  {
+   "category": "ai",
+   "title": "Apple could build an App Store for AI agents",
+   "rep": "de9e873ad9967df9",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "items": [
+    "de9e873ad9967df9"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T19:11:59+00:00",
+   "score": 4.0,
+   "id": "c36"
+  },
+  {
+   "category": "mining",
+   "title": "When a test becomes a crisis",
+   "rep": "a0286848be31b851",
+   "link": "https://www.mining.com/when-a-test-becomes-a-crisis/",
+   "items": [
+    "a0286848be31b851"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T18:27:50+00:00",
+   "score": 4.0,
+   "id": "c37"
+  },
+  {
+   "category": "tech",
+   "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+   "rep": "1bf9e2d7aa9cea91",
+   "link": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "items": [
+    "1bf9e2d7aa9cea91"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T18:10:00+00:00",
+   "score": 4.0,
+   "id": "c38"
+  },
+  {
+   "category": "tech",
+   "title": "How fast can you break an elliptic curve?",
+   "rep": "0d84139e1919899a",
+   "link": "https://ecdlp.live/",
+   "items": [
+    "0d84139e1919899a"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T17:44:04+00:00",
+   "score": 4.0,
+   "id": "c39"
+  },
+  {
+   "category": "tech",
+   "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+   "rep": "1f1d106ca9c7643a",
+   "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+   "items": [
+    "1f1d106ca9c7643a"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T17:29:12+00:00",
+   "score": 4.0,
+   "id": "c40"
+  },
+  {
+   "category": "ai",
+   "title": "YouTube is demonetizing AI music",
+   "rep": "59c6f2f7c7dfd345",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "items": [
+    "59c6f2f7c7dfd345"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:21:15+00:00",
+   "score": 4.0,
+   "id": "c41"
+  },
+  {
+   "category": "tech",
+   "title": "Cracking the cryptogram in a Zürich law firm's window",
+   "rep": "6fab362a94cc680a",
+   "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+   "items": [
+    "6fab362a94cc680a"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:20:37+00:00",
+   "score": 4.0,
+   "id": "c42"
+  },
+  {
+   "category": "tech",
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "rep": "f2d94beae2b6d679",
+   "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "items": [
+    "f2d94beae2b6d679"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:04:41+00:00",
+   "score": 4.0,
+   "id": "c43"
+  },
+  {
+   "category": "tech",
+   "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+   "rep": "35b2ebacda12725b",
+   "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+   "items": [
+    "35b2ebacda12725b"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T12:15:42+00:00",
+   "score": 4.0,
+   "id": "c44"
+  },
+  {
+   "category": "tech",
+   "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+   "rep": "961e0cb6628c16dc",
+   "link": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+   "items": [
+    "961e0cb6628c16dc"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T07:53:47+00:00",
+   "score": 4.0,
+   "id": "c45"
+  },
+  {
+   "category": "tech",
+   "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+   "rep": "d81407d48b2cc185",
+   "link": "https://sspai.com/post/119330",
+   "items": [
+    "d81407d48b2cc185"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T07:16:26+00:00",
+   "score": 4.0,
+   "id": "c46"
+  },
+  {
+   "category": "mining",
+   "title": "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To ...",
+   "rep": "850538e61d535ded",
+   "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-returns-to-washington-as-nvidia-risks-loom-adobe-and-broadcom-earnings-to-keep-investors-clued-in/cN5WaRUR9tu",
+   "items": [
+    "850538e61d535ded"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-07T00:07:00+00:00",
+   "score": 3.0,
+   "id": "c47"
+  },
+  {
+   "category": "mining",
+   "title": "报告：阿根廷农业和矿业扩张提速",
+   "rep": "2de7f2a316f945fc",
+   "link": "https://www.msn.cn/zh-cn/money/%E6%8A%95%E8%B5%84/%E6%8A%A5%E5%91%8A-%E9%98%BF%E6%A0%B9%E5%BB%B7%E5%86%9C%E4%B8%9A%E5%92%8C%E7%9F%BF%E4%B8%9A%E6%89%A9%E5%BC%A0%E6%8F%90%E9%80%9F/ar-AA2j0yFv",
+   "items": [
+    "2de7f2a316f945fc"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T23:55:36+00:00",
+   "score": 3.0,
+   "id": "c48"
+  },
+  {
+   "category": "explosives",
+   "title": "多重因素导致金价大幅波动",
+   "rep": "e3732e92c1ad4f9a",
+   "link": "https://finance.sina.com.cn/money/future/indu/2026-12-07/doc-inkchcyy6755689.shtml",
+   "items": [
+    "e3732e92c1ad4f9a"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T23:55:00+00:00",
+   "score": 3.0,
+   "id": "c49"
+  },
+  {
+   "category": "mining",
+   "title": "“工业维生素”年内涨幅近五成供给 刚性支撑钼价高位运行",
+   "rep": "f31ecffe01eca129",
+   "link": "http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261207_3321731.shtml",
+   "items": [
+    "f31ecffe01eca129"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T23:44:00+00:00",
+   "score": 3.0,
+   "id": "c50"
+  },
+  {
+   "category": "mining",
+   "title": "Gold price prediction 2027: Morgan Stanley has predicted $5,000 per ounce gold rate target ...",
+   "rep": "7361a40fcdedc877",
+   "link": "https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-morgan-stanley-ubs-cibc-td-securities-expect-gold-rate-in-india-to-touch-rs-1-60-lakh-11796622730224.html",
+   "items": [
+    "7361a40fcdedc877"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T23:31:00+00:00",
+   "score": 3.0,
+   "id": "c51"
+  },
+  {
+   "category": "mining",
+   "title": "巴基斯坦：致命矿场袭击不会劝退投资者",
+   "rep": "f0b4374b70984231",
+   "link": "https://wap.cj.sina.cn/pc/7x24/5262999",
+   "items": [
+    "f0b4374b70984231"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T23:31:00+00:00",
+   "score": 3.0,
+   "id": "c52"
+  },
+  {
+   "category": "explosives",
+   "title": "【欧洲】一家破产与一座开工：绿氢产业的\"筛选期\"到了！",
+   "rep": "442d8c2860d32ca8",
+   "link": "https://www.sohu.com/a/1111226224_121124542",
+   "items": [
+    "442d8c2860d32ca8"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T23:13:00+00:00",
+   "score": 3.0,
+   "id": "c53"
+  },
+  {
+   "category": "explosives",
+   "title": "新たな癒やしとして定着したAIペット、一番人気は非言語タイプ ...",
+   "rep": "3398f8f8f0dedefe",
+   "link": "https://www.msn.com/ja-jp/news/techandscience/%E6%96%B0%E3%81%9F%E3%81%AA%E7%99%92%E3%82%84%E3%81%97%E3%81%A8%E3%81%97%E3%81%A6%E5%AE%9A%E7%9D%80%E3%81%97%E3%81%9Fai%E3%83%9A%E3%83%83%E3%83%88-%E4%B8%80%E7%95%AA%E4%BA%BA%E6%B0%97%E3%81%AF%E9%9D%9E%E8%A8%80%E8%AA%9E%E3%82%BF%E3%82%A4%E3%83%97-%E5%8F%A4%E7%94%B0%E9%9B%84%E4%BB%8B%E3%81%AE%E5%AE%B6%E9%9B%BB%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E9%80%9A%E4%BF%A1/ar-AA2j0ltw",
+   "items": [
+    "3398f8f8f0dedefe"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T22:48:29+00:00",
+   "score": 3.0,
+   "id": "c54"
+  },
+  {
+   "category": "ai",
+   "title": "首个信息通信行业反诈自律公约发布",
+   "rep": "ea0289ea01b6bfe3",
+   "link": "https://cj.sina.com.cn/articles/view/5953190046/162d6789e06703yul1",
+   "items": [
+    "ea0289ea01b6bfe3"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T22:47:00+00:00",
+   "score": 3.0,
+   "id": "c55"
+  },
+  {
+   "category": "explosives",
+   "title": "BT opening bell: Sensex rises 280 pts, Nifty crosses 25,750; IT shares lead gains",
+   "rep": "207c244af142f4ee",
+   "link": "https://www.msn.com/en-in/money/topstories/bt-opening-bell-sensex-rises-280-pts-nifty-crosses-25750-it-shares-lead-gains/ar-AA2j0Bvd",
+   "items": [
+    "207c244af142f4ee"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T20:20:40+00:00",
+   "score": 3.0,
+   "id": "c56"
+  },
+  {
+   "category": "mining",
+   "title": "Gold Rates Today 7 December 2026: Are Gold Prices Rising In India? Check The Rates Of 18K ...",
+   "rep": "7c2a804680d9f17d",
+   "link": "https://www.jagranjosh.com/general-knowledge/gold-rates-today-7-december-2026-are-gold-prices-rising-in-india-check-the-rates-of-24k-18k-and-22k-gold-across-20-indian-cities-1820014508-1",
+   "items": [
+    "7c2a804680d9f17d"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T20:14:00+00:00",
+   "score": 3.0,
+   "id": "c57"
+  },
+  {
+   "category": "mining",
+   "title": "Passports, borders and the proof of reform",
+   "rep": "66903b21fb9ae0cd",
+   "link": "https://guardian.ng/opinion/passports-borders-and-the-proof-of-reform/",
+   "items": [
+    "66903b21fb9ae0cd"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T20:00:00+00:00",
+   "score": 3.0,
+   "id": "c58"
+  },
+  {
+   "category": "mining",
+   "title": "Gold, silver prices today, 7 December: Market is expecting a 25 bps US Fed rate hike",
+   "rep": "55e42121b71c9092",
+   "link": "https://www.livemint.com/market/commodities/gold-silver-prices-today-7-december-how-may-us-fed-rate-hike-affect-gold-silver-rates-in-india-on-mcx-explained-11796613372637.html",
+   "items": [
+    "55e42121b71c9092"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T19:46:00+00:00",
+   "score": 3.0,
+   "id": "c59"
+  },
+  {
+   "category": "mining",
+   "title": "Ramelius Resources Shares Gain 6% in Heaviest Trading Among Gold Miners as Bullion Rally ...",
+   "rep": "2a1c43d071c294ef",
+   "link": "https://www.ibtimes.com.au/ramelius-resources-shares-rise-gold-rebound-1879932",
+   "items": [
+    "2a1c43d071c294ef"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T19:36:00+00:00",
+   "score": 3.0,
+   "id": "c60"
+  },
+  {
+   "category": "mining",
+   "title": "Gold, Silver Rate Today Live Updates: Gold slips from two-week high ahead of Fed rate decision",
+   "rep": "cae89b68dfb16180",
+   "link": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-rate-today-live-updates-18k-22-carat-24k-gold-price-10g-silver-cost-per-kg-mcx-comex-etf-stock-precious-metal-gold-prediction-city-wise-cost-latest-gold-news/liveblog/136513461.cms",
+   "items": [
+    "cae89b68dfb16180"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T19:11:00+00:00",
+   "score": 3.0,
+   "id": "c61"
+  },
+  {
+   "category": "mining",
+   "title": "Gold price forecast ahead of Fed interest rate decision and US inflation data",
+   "rep": "75052f6f183877ea",
+   "link": "https://invezz.com/news/2026/12/07/gold-price-forecast-ahead-of-fed-interest-rate-decision-and-us-inflation-data/",
+   "items": [
+    "75052f6f183877ea"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T19:00:00+00:00",
+   "score": 3.0,
+   "id": "c62"
+  },
+  {
+   "category": "explosives",
+   "title": "The 10 most shorted ASX stocks plus the biggest risers and fallers – Week 50",
+   "rep": "f16dffebbf53ca1f",
+   "link": "https://www.msn.com/en-au/money/top-stocks/the-10-most-shorted-asx-stocks-plus-the-biggest-risers-and-fallers-week-50/ar-AA2iZWSs",
+   "items": [
+    "f16dffebbf53ca1f"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T18:56:57+00:00",
+   "score": 3.0,
+   "id": "c63"
+  },
+  {
+   "category": "mining",
+   "title": "演唱会周边为何能卖千万？",
+   "rep": "b6950ae30f9a5161",
+   "link": "https://www.huxiu.com/article/4910627.html",
+   "items": [
+    "b6950ae30f9a5161"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T18:11:00+00:00",
+   "score": 3.0,
+   "id": "c64"
+  },
+  {
+   "category": "mining",
+   "title": "ASX 200 Today: Gold Miners Soar but Bank Slide Threatens Seven-Day Winning Streak Ahead of ...",
+   "rep": "e9f509844b779125",
+   "link": "https://www.ibtimes.com.au/asx-200-gold-miners-banks-rba-decision-1879942",
+   "items": [
+    "e9f509844b779125"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:53:00+00:00",
+   "score": 3.0,
+   "id": "c65"
+  },
+  {
+   "category": "mining",
+   "title": "铜矿加工费仍处历史低位，有色金属ETF华夏（516650）逆市上涨",
+   "rep": "f6b1de568b0a4977",
+   "link": "https://news.qq.com/rain/a/20261207A08UR700",
+   "items": [
+    "f6b1de568b0a4977"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:53:00+00:00",
+   "score": 3.0,
+   "id": "c66"
+  },
+  {
+   "category": "mining",
+   "title": "矿业出海（五）——中标矿山项目后，工程款真的能收回来吗？",
+   "rep": "448223b17f75045a",
+   "link": "https://www.sohu.com/a/1111412760_120942243",
+   "items": [
+    "448223b17f75045a"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:17:00+00:00",
+   "score": 3.0,
+   "id": "c67"
+  },
+  {
+   "category": "explosives",
+   "title": "Oscar season is finally here. Who were the big winners this week?",
+   "rep": "a6dd32ccca48d9e4",
+   "link": "https://www.msn.com/en-au/entertainment/celebrities/oscar-season-is-finally-here-who-were-the-big-winners-this-week/ar-AA2iZrrA",
+   "items": [
+    "a6dd32ccca48d9e4"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:00:14+00:00",
+   "score": 3.0,
+   "id": "c68"
+  },
+  {
+   "category": "explosives",
+   "title": "University of Melbourne develops AI framework to improve landslide early warning systems",
+   "rep": "91510337c775863a",
+   "link": "https://propnewstime.com/latestnewsstories/NDE5NzM=/university-of-melbourne-develops-ai-framework-to-improve-landslide-early-warning-systems",
+   "items": [
+    "91510337c775863a"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:00:00+00:00",
+   "score": 3.0,
+   "id": "c69"
+  },
+  {
+   "category": "explosives",
+   "title": "AI breaks new ground in world of mining",
+   "rep": "adfb75b9a4132479",
+   "link": "https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a?syn-25a6b1a6=1",
+   "items": [
+    "adfb75b9a4132479"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:00:00+00:00",
+   "score": 3.0,
+   "id": "c70"
+  },
+  {
+   "category": "explosives",
+   "title": "Thunder Lock In Key WBBL Trio",
+   "rep": "31aac14710ad7b3c",
+   "link": "https://www.sydneythunder.com.au/news/4619628/thunder-lock-in-key-wbbl-trio",
+   "items": [
+    "31aac14710ad7b3c"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:00:00+00:00",
+   "score": 3.0,
+   "id": "c71"
+  },
+  {
+   "category": "explosives",
+   "title": "美军高官称中国测试天基武器",
+   "rep": "4b04cc9cb826bdc1",
+   "link": "https://cn.nytimes.com/china/20261207/china-tested-space-based-weapon/",
+   "items": [
+    "4b04cc9cb826bdc1"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:00:00+00:00",
+   "score": 3.0,
+   "id": "c72"
+  },
+  {
+   "category": "mining",
+   "title": "Name change for iconic landmark after 113 years in South Africa, and SABC coming after ...",
+   "rep": "ba2f0ba526c0db95",
+   "link": "https://businesstech.co.za/news/5-things/887913/name-change-for-iconic-landmark-after-113-years-in-south-africa-and-sabc-coming-after-those-who-pay-their-tv-licences/",
+   "items": [
+    "ba2f0ba526c0db95"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:00:00+00:00",
+   "score": 3.0,
+   "id": "c73"
+  },
+  {
+   "category": "mining",
+   "title": "Gold, Silver Prices Today (December 7): Live Updates – Gold declines as traders assess ...",
+   "rep": "39f3a6f36b8ef1cd",
+   "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14097360.html",
+   "items": [
+    "39f3a6f36b8ef1cd"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:00:00+00:00",
+   "score": 3.0,
+   "id": "c74"
+  },
+  {
+   "category": "mining",
+   "title": "Surbiton flags risk of lost franking credits if Gold Fields, Northern Star deal realises",
+   "rep": "581768cdf5d24bc5",
+   "link": "https://www.miningweekly.com/article/surbiton-flags-risk-of-lost-franking-credits-if-gold-fields-northern-star-deal-realises-2026-12-07",
+   "items": [
+    "581768cdf5d24bc5"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:00:00+00:00",
+   "score": 3.0,
+   "id": "c75"
+  },
+  {
+   "category": "mining",
+   "title": "港股黄金股走强 赤峰黄金、潼关黄金双双涨超7%",
+   "rep": "b426fb4068d1acc8",
+   "link": "https://finance.eastmoney.com/a/202612073948707074.html",
+   "items": [
+    "b426fb4068d1acc8"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:00:00+00:00",
+   "score": 3.0,
+   "id": "c76"
+  },
+  {
+   "category": "mining",
+   "title": "恒生指数开盘涨0.29%，恒生科技指数涨0.01%",
+   "rep": "00897697c16e30b8",
+   "link": "https://m.21jingji.com/article/20261207/herald/361a8f9abf8538f322a3394704c7439b.html",
+   "items": [
+    "00897697c16e30b8"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:00:00+00:00",
+   "score": 3.0,
+   "id": "c77"
+  },
+  {
+   "category": "mining",
+   "title": "博时中证有色金属矿业主题ETF（562450）2026年12月7日申赎清单调整 ...",
+   "rep": "14e035447142d267",
+   "link": "https://finance.sina.com.cn/money/fund/aiassistant/etfssqd/2026-12-07/doc-inkchcza3540668.shtml",
+   "items": [
+    "14e035447142d267"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T16:00:00+00:00",
+   "score": 3.0,
+   "id": "c78"
+  },
+  {
+   "category": "mining",
+   "title": "汇丰下调金矿股2027年盈测19%至26% 紫金黄金国际降级",
+   "rep": "bd0f59ce7c4f5406",
+   "link": "https://www.guandian.cn/article/20261207/638409.html",
+   "items": [
+    "bd0f59ce7c4f5406"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T15:33:00+00:00",
+   "score": 3.0,
+   "id": "c79"
+  },
+  {
+   "category": "mining",
+   "title": "后量子加密风险预警促使黄金与比特币脱钩 CNMC金矿上涨5.2%",
+   "rep": "b5834629832b0c2d",
+   "link": "https://www.businesstimes.com.sg/zh-hans/companies-markets/cnmc-goldmine-rises-5-2-gold-decouples-bitcoin-amid-warnings-post-quantum-encryption-risks",
+   "items": [
+    "b5834629832b0c2d"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T14:43:00+00:00",
+   "score": 3.0,
+   "id": "c80"
+  },
+  {
+   "category": "explosives",
+   "title": "Wemby and Advanced Statistics Agree: Spurs Have NBA's Best Lineup",
+   "rep": "e92dabf235fde69e",
+   "link": "https://ca.sports.yahoo.com/news/wemby-advanced-statistics-agree-spurs-221436526.html",
+   "items": [
+    "e92dabf235fde69e"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T14:14:00+00:00",
+   "score": 3.0,
+   "id": "c81"
+  },
+  {
+   "category": "mining",
+   "title": "恒誉科技3亿元低度钛矿制备高端富钛材料项目开工",
+   "rep": "35d1f06db1896be9",
+   "link": "https://www.eeo.com.cn/2026/1207/1116153.shtml",
+   "items": [
+    "35d1f06db1896be9"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T14:04:00+00:00",
+   "score": 3.0,
+   "id": "c82"
+  },
+  {
+   "category": "explosives",
+   "title": "Santa Cruz in Argentina pushes green hydrogen planning, but projects remain at development ...",
+   "rep": "edc770c99b8cca4f",
+   "link": "https://www.hydrogenfuelnews.com/santa-cruz-pushes-green-hydrogen-planning-but-projects-remain-at-development-sta/8577242/",
+   "items": [
+    "edc770c99b8cca4f"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T14:03:00+00:00",
+   "score": 3.0,
+   "id": "c83"
+  },
+  {
+   "category": "mining",
+   "title": "开滦集团唐山矿业公司扎实推进冬季“四防”工作",
+   "rep": "c8cda1be24627488",
+   "link": "https://feng.ifeng.com/c/8yeuIQCaTRN",
+   "items": [
+    "c8cda1be24627488"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T13:59:00+00:00",
+   "score": 3.0,
+   "id": "c84"
+  },
+  {
+   "category": "mining",
+   "title": "有色金属矿业板块走强，矿业ETF国泰（561330）标的指数涨2%",
+   "rep": "cade9413c87231bf",
+   "link": "https://news.ifeng.com/c/8yerwuPxNDG",
+   "items": [
+    "cade9413c87231bf"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T13:25:00+00:00",
+   "score": 3.0,
+   "id": "c85"
+  },
+  {
+   "category": "ai",
+   "title": "港股AI应用行情再度升温，MiniMax新模型发布",
+   "rep": "11a9321078981239",
+   "link": "https://feng.ifeng.com/c/8yeqMwN4Vyq",
+   "items": [
+    "11a9321078981239"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T12:55:00+00:00",
+   "score": 3.0,
+   "id": "c86"
+  },
+  {
+   "category": "explosives",
+   "title": "Why Is Pacific Lime and Cement (ASX:PLA) Building at Kido?",
+   "rep": "581145bd925f1446",
+   "link": "https://kalkinemedia.com/au/stocks/industrial/why-is-pacific-lime-and-cement-asxpla-building-at-kido",
+   "items": [
+    "581145bd925f1446"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T12:49:00+00:00",
+   "score": 3.0,
+   "id": "c87"
+  },
+  {
+   "category": "explosives",
+   "title": "泰国总理12天两度访华 经济合作成主线",
+   "rep": "40cfebdd321065b0",
+   "link": "https://news.china.com/socialgd/10000169/20261207/50011134.html",
+   "items": [
+    "40cfebdd321065b0"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T12:44:00+00:00",
+   "score": 3.0,
+   "id": "c88"
+  },
+  {
+   "category": "explosives",
+   "title": "12天内去而复返 泰国贵客再次抵华 高层急商稀土禁令与合作",
+   "rep": "6ffe5983fffb5668",
+   "link": "https://news.china.com/socialgd/10000169/20261207/50011094_all.html",
+   "items": [
+    "6ffe5983fffb5668"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T12:40:00+00:00",
+   "score": 3.0,
+   "id": "c89"
+  },
+  {
+   "category": "explosives",
+   "title": "Vatican panel faults Catholic Church for 'gaslighting' abuse victims",
+   "rep": "d18ccfc8c627f846",
+   "link": "https://theeagle.com/life-entertainment/nation-world/faith-values/article_d9e0685f-368b-5963-a35e-32a92f54cb65.html",
+   "items": [
+    "d18ccfc8c627f846"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T12:30:00+00:00",
+   "score": 3.0,
+   "id": "c90"
+  },
+  {
+   "category": "explosives",
+   "title": "Power Minerals Reports 43m at 2,047 ppm Y2O3 in Morro do Ferro Drilling Campaign",
+   "rep": "eeffddf7c3cde9ed",
+   "link": "https://kalkinemedia.com/au/news/announcements/power-minerals-reports-43m-at-2047-ppm-y2o3-in-morro-do-ferro-drilling-campaign",
+   "items": [
+    "eeffddf7c3cde9ed"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T12:15:00+00:00",
+   "score": 3.0,
+   "id": "c91"
+  },
+  {
+   "category": "explosives",
+   "title": "Fon soruşturmasında Şahap Kavcıoğlu'nun ifadesi neden alınmadı? Ramazan Başak 11 ...",
+   "rep": "573852fca85089e4",
+   "link": "https://www.aydinlik.com.tr/haber/sahap-kavcioglunun-ifadesi-neden-alinmadi-15-gunluk-sure-602492",
+   "items": [
+    "573852fca85089e4"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T11:58:00+00:00",
+   "score": 3.0,
+   "id": "c92"
+  },
+  {
+   "category": "explosives",
+   "title": "苹果产品更新计划曝光，2027年初预计推出8款新品：iPhone 18将搭载A20 ...",
+   "rep": "ff130e17c9dd9f5e",
+   "link": "https://www.sohu.com/a/1111125104_121117463",
+   "items": [
+    "ff130e17c9dd9f5e"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T11:35:00+00:00",
+   "score": 3.0,
+   "id": "c93"
+  },
+  {
+   "category": "ai",
+   "title": "特多发布人工智能评估报告，拟打造统一数字公共服务门户利好",
+   "rep": "a5b27501b6e6b0ac",
+   "link": "https://news.10jqka.com.cn/20261207/c682594623.shtml",
+   "items": [
+    "a5b27501b6e6b0ac"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T11:01:00+00:00",
+   "score": 3.0,
+   "id": "c94"
+  },
+  {
+   "category": "ai",
+   "title": "MiniMax发布M4大模型并自研稀疏注意力机制MSA，突破HBM瓶颈优化AI基建",
+   "rep": "aa0ef043983aebc1",
+   "link": "https://www.smarthey.com/detail/210085802620.html",
+   "items": [
+    "aa0ef043983aebc1"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T10:53:00+00:00",
+   "score": 3.0,
+   "id": "c95"
+  },
+  {
+   "category": "explosives",
+   "title": "名表拍卖哪些表最受欢迎？3个维度拆解亿万级成交逻辑+FAQ",
+   "rep": "c3b3722cec9117e8",
+   "link": "https://cj.sina.com.cn/articles/view/7879777222/1d5abdbc606801p75r",
+   "items": [
+    "c3b3722cec9117e8"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T09:57:00+00:00",
+   "score": 3.0,
+   "id": "c96"
+  },
+  {
+   "category": "explosives",
+   "title": "乘联分会崔东树：前11月真正新车144款 纯电79款增程45款",
+   "rep": "2d8360b41627775f",
+   "link": "https://www.sohu.com/a/1111100558_121423427",
+   "items": [
+    "2d8360b41627775f"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T09:19:00+00:00",
+   "score": 3.0,
+   "id": "c97"
+  },
+  {
+   "category": "explosives",
+   "title": "Week 13 inactives for Lions",
+   "rep": "3c04a3ecdcb4dabf",
+   "link": "https://www.msn.com/en-us/sports/football/week-13-inactives-for-lions/ar-AA2iYr96",
+   "items": [
+    "3c04a3ecdcb4dabf"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T08:36:07+00:00",
+   "score": 3.0,
+   "id": "c98"
+  },
+  {
+   "category": "explosives",
+   "title": "Mining and being a good neighbor need not be mutually exclusive",
+   "rep": "318c5ae16714a0a3",
+   "link": "https://www.newsminer.com/opinion/editorials/mining-and-being-a-good-neighbor-need-not-be-mutually-exclusive/article_d3c79bcd-2492-40b1-806c-5e2c26376368.html",
+   "items": [
+    "318c5ae16714a0a3"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T07:00:00+00:00",
+   "score": 3.0,
+   "id": "c99"
+  },
+  {
+   "category": "mining",
+   "title": "Zimbabwe gold mines at Gwanda and Kwekwe in a $600m “flagship” investment MoU",
+   "rep": "1a1574bf4e3e2d98",
+   "link": "https://energy-news-network.com/industry-news/zimbabwe-gold-mines-duration-gold-crrg-mou/",
+   "items": [
+    "1a1574bf4e3e2d98"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T07:00:00+00:00",
+   "score": 3.0,
+   "id": "c100"
+  },
+  {
+   "category": "explosives",
+   "title": "突破27℃！舟山今天热情过头！马上反转，降雨、大风、温度暴跌...……",
+   "rep": "3007284862dfb57f",
+   "link": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkcerxp3987178.shtml",
+   "items": [
+    "3007284862dfb57f"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T06:54:00+00:00",
+   "score": 3.0,
+   "id": "c101"
+  },
+  {
+   "category": "mining",
+   "title": "UNECA begins work on Africa-specific ESG framework",
+   "rep": "0c01973da2ecb20d",
+   "link": "https://www.msn.com/en-xl/africa/nigeria/uneca-begins-work-on-africa-specific-esg-framework/ar-AA2iY7fg",
+   "items": [
+    "0c01973da2ecb20d"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T06:10:32+00:00",
+   "score": 3.0,
+   "id": "c102"
+  },
+  {
+   "category": "explosives",
+   "title": "AI硬件，魅族跟风",
+   "rep": "29ce7df5457d7887",
+   "link": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcfhvk7075225.shtml",
+   "items": [
+    "29ce7df5457d7887"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T06:06:00+00:00",
+   "score": 3.0,
+   "id": "c103"
+  },
+  {
+   "category": "mining",
+   "title": "The small town in South Africa known for its record -20 degree temperature, that created ...",
+   "rep": "7aa46610a03cf5c7",
+   "link": "https://businesstech.co.za/news/lifestyle/884477/the-small-town-in-south-africa-known-for-its-record-20-degree-temperature-that-created-one-of-the-countrys-most-iconic-brands/",
+   "items": [
+    "7aa46610a03cf5c7"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T06:00:00+00:00",
+   "score": 3.0,
+   "id": "c104"
+  },
+  {
+   "category": "explosives",
+   "title": "Toyflation? Holiday shoppers face price hikes for playthings",
+   "rep": "7ccf27f4781f7c26",
+   "link": "https://jg-tc.com/news/nation-world/business/economy/article_da1aaecc-4bd6-5d83-a24d-93a3c338dab1.html",
+   "items": [
+    "7ccf27f4781f7c26"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T05:30:00+00:00",
+   "score": 3.0,
+   "id": "c105"
+  },
+  {
+   "category": "explosives",
+   "title": "Whitney Leavitt’s Broadway Vocals Divide the Internet. Inside the Debate Over Celebrity ...",
+   "rep": "0d1b4a2f86a2ebab",
+   "link": "https://www.yahoo.com/entertainment/celebrity/articles/whitney-leavitt-broadway-vocals-divide-131054620.html",
+   "items": [
+    "0d1b4a2f86a2ebab"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T05:10:00+00:00",
+   "score": 3.0,
+   "id": "c106"
+  },
+  {
+   "category": "mining",
+   "title": "Rwanda mining finance: NCBA Bank Rwanda plans equipment loans for the country’s miners",
+   "rep": "dbdab0c4966d05b3",
+   "link": "https://energy-news-network.com/industry-news/rwanda-mining-finance-ncba-nedbank/",
+   "items": [
+    "dbdab0c4966d05b3"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T03:53:00+00:00",
+   "score": 3.0,
+   "id": "c107"
+  },
+  {
+   "category": "mining",
+   "title": "Mining Marshals probe: The N2billion allegation still hanging over Reps investigation",
+   "rep": "f73c801348ac9d85",
+   "link": "https://pmnewsnigeria.com/2026/12/06/mining-marshals-probe-the-n2billion-allegation-still-hanging-over-reps-investigation/",
+   "items": [
+    "f73c801348ac9d85"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T02:41:00+00:00",
+   "score": 3.0,
+   "id": "c108"
+  },
+  {
+   "category": "mining",
+   "title": "South Africa’s defence industry has the power to fuel growth",
+   "rep": "53ebe910b27596a2",
+   "link": "https://sundayworld.co.za/business/south-africas-defence-industry-has-the-power-to-fuel-growth/",
+   "items": [
+    "53ebe910b27596a2"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T01:56:00+00:00",
+   "score": 3.0,
+   "id": "c109"
+  },
+  {
+   "category": "explosives",
+   "title": "日本独自用餐的艺术 为何值得一个人细细品味？",
+   "rep": "42ae6ce9ac0c2dbb",
+   "link": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/simp",
+   "items": [
+    "42ae6ce9ac0c2dbb"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T00:38:00+00:00",
+   "score": 3.0,
+   "id": "c110"
+  },
+  {
+   "category": "explosives",
+   "title": "Johaug i rute til OL-kravet",
+   "rep": "b77fed26d5767bcd",
+   "link": "https://www.nrk.no/sport/johaug-i-rute-til-ol-kravet-1.18093795",
+   "items": [
+    "b77fed26d5767bcd"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-06T00:17:00+00:00",
+   "score": 3.0,
+   "id": "c111"
+  },
+  {
+   "category": "ai",
+   "title": "中国电信发布2850亿参数MoE大模型 全程国产芯片训练",
+   "rep": "48eb6e15469989c9",
+   "link": "https://www.msn.com/zh-cn/%E6%8A%80%E6%9C%AF/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E4%B8%AD%E5%9B%BD%E7%94%B5%E4%BF%A1%E5%8F%91%E5%B8%832850%E4%BA%BF%E5%8F%82%E6%95%B0moe%E5%A4%A7%E6%A8%A1%E5%9E%8B-%E5%85%A8%E7%A8%8B%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E8%AE%AD%E7%BB%83/ar-AA2iXvqH",
+   "items": [
+    "48eb6e15469989c9"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-05T22:36:50+00:00",
+   "score": 3.0,
+   "id": "c112"
+  },
+  {
+   "category": "ai",
+   "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+   "rep": "e730f935f50858d9",
+   "link": "https://www.qbitai.com/2026/12/515577.html",
+   "items": [
+    "e730f935f50858d9"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-05T16:56:54+00:00",
+   "score": 3.0,
+   "id": "c113"
+  },
+  {
+   "category": "explosives",
+   "title": "A Utah family's decades-long search for answers in teen's disappearance",
+   "rep": "755de3de80ecd6fb",
+   "link": "https://www.yahoo.com/news/us/articles/utah-familys-decades-long-search-030000206.html",
+   "items": [
+    "755de3de80ecd6fb"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-05T16:01:00+00:00",
+   "score": 3.0,
+   "id": "c114"
+  },
+  {
+   "category": "explosives",
+   "title": "Prep Baseball Wisconsin Best of 2026: Top Fastball Velocities",
+   "rep": "858415e3dd0fc586",
+   "link": "https://www.prepbaseballreport.com/news/WI/prep-baseball-wisconsin-best-of-2026--top-fastball-velocities",
+   "items": [
+    "858415e3dd0fc586"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-05T16:01:00+00:00",
+   "score": 3.0,
+   "id": "c115"
+  },
+  {
+   "category": "explosives",
+   "title": "Media Statement: Committee Concludes Public Hearings on Mine Health and Safety Amendment ...",
+   "rep": "c7fe7c8b94ae1063",
+   "link": "https://www.parliament.gov.za/press-releases/media-statement-committee-concludes-public-hearings-mine-health-and-safety-amendment-bill-north-west-calls-protection-beyond-mine-gates",
+   "items": [
+    "c7fe7c8b94ae1063"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-05T16:01:00+00:00",
+   "score": 3.0,
+   "id": "c116"
+  },
+  {
+   "category": "mining",
+   "title": "Rwanda: Mine Workers to Get Protection Against Weather-Related Income Losses",
+   "rep": "9c7a0d0a10ceffbf",
+   "link": "https://allafrica.com/stories/202612070131.html",
+   "items": [
+    "9c7a0d0a10ceffbf"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-05T16:01:00+00:00",
+   "score": 3.0,
+   "id": "c117"
+  },
+  {
+   "category": "explosives",
+   "title": "大姑姐把外甥户口偷偷迁入我家，我假装知道，半年后征收款下来 ...",
+   "rep": "3aee5eba2126e837",
+   "link": "https://www.sohu.com/a/1110806536_122901324",
+   "items": [
+    "3aee5eba2126e837"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-05T08:59:00+00:00",
+   "score": 3.0,
+   "id": "c118"
+  },
+  {
+   "category": "explosives",
+   "title": "Lif Lindesberg kryssade mot Eskil",
+   "rep": "c81b55b0e91ecbd4",
+   "link": "https://www.na.se/sport/lif-lindesberg-kryssade-mot-eskil/",
+   "items": [
+    "c81b55b0e91ecbd4"
+   ],
+   "sources": 1,
+   "hits": [],
+   "latest": "2026-12-05T08:35:00+00:00",
+   "score": 3.0,
+   "id": "c119"
+  }
+ ],
+ "digest": null,
+ "digest_note": "未设置 LLM_API_KEY",
+ "translate": {
+  "total": 103,
+  "done": 103,
+  "engines": {
+   "谷歌翻译": 103
+  },
+  "error": "微软翻译：HTTPError"
+ },
+ "status": [
+  {
+   "name": "国际民爆企业",
+   "category": "explosives",
+   "ok": true,
+   "fetched": 14,
+   "new": 14,
+   "error": ""
+  },
+  {
+   "name": "硝酸铵市场",
+   "category": "explosives",
+   "ok": true,
+   "fetched": 14,
+   "new": 1,
+   "error": ""
+  },
+  {
+   "name": "爆破技术与安全（英文）",
+   "category": "explosives",
+   "ok": true,
+   "fetched": 14,
+   "new": 6,
+   "error": ""
+  },
+  {
+   "name": "民爆行业",
+   "category": "explosives",
+   "ok": true,
+   "fetched": 10,
+   "new": 10,
+   "error": ""
+  },
+  {
+   "name": "国内民爆企业",
+   "category": "explosives",
+   "ok": true,
+   "fetched": 14,
+   "new": 9,
+   "error": ""
+  },
+  {
+   "name": "硝酸铵（中文）",
+   "category": "explosives",
+   "ok": true,
+   "fetched": 14,
+   "new": 2,
+   "error": ""
+  },
+  {
+   "name": "MINING.COM",
+   "category": "mining",
+   "ok": true,
+   "fetched": 36,
+   "new": 1,
+   "error": ""
+  },
+  {
+   "name": "International Mining",
+   "category": "mining",
+   "ok": true,
+   "fetched": 12,
+   "new": 1,
+   "error": ""
+  },
+  {
+   "name": "The Northern Miner",
+   "category": "mining",
+   "ok": true,
+   "fetched": 20,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "name": "非洲矿业新闻",
+   "category": "mining",
+   "ok": true,
+   "fetched": 14,
+   "new": 9,
+   "error": ""
+  },
+  {
+   "name": "Mining Review Africa",
+   "category": "mining",
+   "ok": true,
+   "fetched": 14,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "name": "Australian Mining",
+   "category": "mining",
+   "ok": true,
+   "fetched": 5,
+   "new": 5,
+   "error": ""
+  },
+  {
+   "name": "尼日利亚矿业新闻",
+   "category": "mining",
+   "ok": true,
+   "fetched": 14,
+   "new": 8,
+   "error": ""
+  },
+  {
+   "name": "黄金市场新闻",
+   "category": "mining",
+   "ok": true,
+   "fetched": 14,
+   "new": 10,
+   "error": ""
+  },
+  {
+   "name": "中文矿业新闻",
+   "category": "mining",
+   "ok": true,
+   "fetched": 14,
+   "new": 14,
+   "error": ""
+  },
+  {
+   "name": "OpenAI",
+   "category": "ai",
+   "ok": true,
+   "fetched": 1447,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "name": "Anthropic",
+   "category": "ai",
+   "ok": true,
+   "fetched": 29,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "name": "Google DeepMind",
+   "category": "ai",
+   "ok": true,
+   "fetched": 100,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "name": "Google Research",
+   "category": "ai",
+   "ok": true,
+   "fetched": 100,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "name": "Hugging Face 博客",
+   "category": "ai",
+   "ok": true,
+   "fetched": 928,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "name": "MIT 科技评论 · AI",
+   "category": "ai",
+   "ok": true,
+   "fetched": 10,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "name": "The Verge · AI",
+   "category": "ai",
+   "ok": true,
+   "fetched": 10,
+   "new": 2,
+   "error": ""
+  },
+  {
+   "name": "Simon Willison",
+   "category": "ai",
+   "ok": true,
+   "fetched": 30,
+   "new": 2,
+   "error": ""
+  },
+  {
+   "name": "量子位",
+   "category": "ai",
+   "ok": true,
+   "fetched": 10,
+   "new": 6,
+   "error": ""
+  },
+  {
+   "name": "中文 AI 新闻",
+   "category": "ai",
+   "ok": true,
+   "fetched": 14,
+   "new": 8,
+   "error": ""
+  },
+  {
+   "name": "Hacker News 热门",
+   "category": "tech",
+   "ok": true,
+   "fetched": 12,
+   "new": 10,
+   "error": ""
+  },
+  {
+   "name": "GitHub Blog",
+   "category": "tech",
+   "ok": true,
+   "fetched": 10,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "name": "Cloudflare Blog",
+   "category": "tech",
+   "ok": true,
+   "fetched": 20,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "name": "InfoQ",
+   "category": "tech",
+   "ok": true,
+   "fetched": 15,
+   "new": 4,
+   "error": ""
+  },
+  {
+   "name": "Ars Technica",
+   "category": "tech",
+   "ok": true,
+   "fetched": 20,
+   "new": 2,
+   "error": ""
+  },
+  {
+   "name": "阮一峰的网络日志",
+   "category": "tech",
+   "ok": true,
+   "fetched": 3,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "name": "少数派",
+   "category": "tech",
+   "ok": true,
+   "fetched": 10,
+   "new": 4,
+   "error": ""
+  },
+  {
+   "name": "美团技术团队",
+   "category": "tech",
+   "ok": true,
+   "fetched": 10,
+   "new": 0,
+   "error": ""
+  }
+ ]
+}
